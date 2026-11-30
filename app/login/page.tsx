@@ -43,6 +43,8 @@ function LoginForm() {
       if (result.error === 'EmailNotVerified') {
         setUnverifiedEmail(values.username.includes('@') ? values.username : '');
         setServerError('Please verify your email before signing in.');
+      } else if (result.error === 'AccountLocked') {
+        setServerError('Sign-in is temporarily locked after too many failed attempts. Please wait about 24 hours, then try again. If you need help sooner, contact support.');
       } else {
         setServerError('Invalid username or password.');
       }
