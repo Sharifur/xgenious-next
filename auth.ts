@@ -32,7 +32,12 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
             }),
             cache: 'no-store',
           });
-          if (!res.ok) return null;
+          if (!res.ok) {
+            // JWT plugin locks the account after repeated failed sign-ins; surface it instead of "invalid password"
+            const body = await res.text().catch(() => '');
+            if (body.includes('too_many_retries')) throw new Error('AccountLocked');
+            return null;
+          }
           const data = await res.json();
           if (!data.token) return null;
 
@@ -62,7 +67,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
             wpUserId,
           };
         } catch (err) {
-          if (err instanceof Error && err.message === 'EmailNotVerified') throw err;
+          if (err instanceof Error && (err.message === 'EmailNotVerified' || err.message === 'AccountLocked')) throw err;
           return null;
         }
       },
