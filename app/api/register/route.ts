@@ -81,7 +81,7 @@ export async function POST(req: NextRequest) {
 
   // Mark email as unverified and record send timestamp (requires WP mu-plugin for meta)
   await fetch(`${WP_BASE}/wp-json/wp/v2/users/${userId}`, {
-    method: 'PUT',
+    method: 'POST',
     headers: {
       'Content-Type': 'application/json',
       Authorization: `Basic ${credentials}`,

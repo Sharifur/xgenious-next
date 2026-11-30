@@ -52,7 +52,7 @@ export async function POST(req: NextRequest) {
   const sentAt = now;
 
   await fetch(`${WP_BASE}/wp-json/wp/v2/users/${user.id}`, {
-    method: 'PUT',
+    method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Basic ${credentials}` },
     body: JSON.stringify({ meta: { email_verification_sent_at: sentAt } }),
     cache: 'no-store',

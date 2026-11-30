@@ -49,7 +49,7 @@ export async function POST(req: NextRequest) {
 
   // Update password via admin API
   const updateRes = await fetch(`${WP_BASE}/wp-json/wp/v2/users/${uid}`, {
-    method: 'PUT',
+    method: 'POST',
     headers: {
       'Content-Type': 'application/json',
       Authorization: `Basic ${credentials}`,
@@ -81,7 +81,7 @@ export async function POST(req: NextRequest) {
 
   // Clear the reset token to prevent reuse
   await fetch(`${WP_BASE}/wp-json/wp/v2/users/${uid}`, {
-    method: 'PUT',
+    method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Basic ${credentials}` },
     body: JSON.stringify({ meta: { password_reset_requested_at: 0 } }),
     cache: 'no-store',

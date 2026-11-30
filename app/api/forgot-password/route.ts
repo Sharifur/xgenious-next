@@ -40,7 +40,7 @@ export async function POST(req: NextRequest) {
   const requestedAt = now;
 
   await fetch(`${WP_BASE}/wp-json/wp/v2/users/${user.id}`, {
-    method: 'PUT',
+    method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Basic ${credentials}` },
     body: JSON.stringify({ meta: { password_reset_requested_at: requestedAt } }),
     cache: 'no-store',
