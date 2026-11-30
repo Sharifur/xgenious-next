@@ -12,9 +12,9 @@ export const AI_IMAGE_METADATA_REMOVER: FreeTool = {
   tier: 1,
   color: '#f26b4e',
   lightColor: '#fff1ee',
-  metaTitle: 'Remove C2PA & AI Metadata from Images Free | Xgenious',
+  metaTitle: 'AI Metadata Remover: Remove C2PA from Images Free | Xgenious',
   metaDescription:
-    'Remove C2PA metadata and AI metadata from images free. Strips Content Credentials, EXIF and GPS from JPG, PNG, WebP, HEIC and AVIF. No signup, nothing uploaded.',
+    'Free AI metadata remover: strip C2PA Content Credentials, EXIF and GPS from JPG, PNG, WebP, HEIC and AVIF. No signup, nothing uploaded.',
   keywords: [
     'image metadata remover', 'ai image metadata remover', 'metadata remover', 'remove ai metadata from image',
     'remove c2pa', 'remove c2pa metadata', 'remove c2pa from image', 'remove ai metadata', 'remove metadata from image', 'exif remover', 'remove exif data',
