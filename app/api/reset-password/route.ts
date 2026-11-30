@@ -66,6 +66,15 @@ export async function POST(req: NextRequest) {
 
   console.log('[reset-password] WP password updated OK', { uid, status: updateRes.status });
 
+  // Clear the reset token now that the password is changed, so the link cannot be reused
+  // even if the verification below fails.
+  await fetch(`${WP_BASE}/wp-json/wp/v2/users/${uid}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Authorization: `Basic ${credentials}` },
+    body: JSON.stringify({ meta: { password_reset_requested_at: 0 } }),
+    cache: 'no-store',
+  }).catch(() => null);
+
   // Verify the new password actually works — WP can return 200 without persisting the change
   const jwtTestRes = await fetch(`${WP_BASE}/wp-json/jwt-auth/v1/token`, {
     method: 'POST',
@@ -76,16 +85,21 @@ export async function POST(req: NextRequest) {
   if (!jwtTestRes.ok) {
     const jwtBody = await jwtTestRes.text().catch(() => '(unreadable)');
     console.error('[reset-password] JWT test failed after password update', { uid, status: jwtTestRes.status, body: jwtBody });
+
+    // Password was saved (WP returned 200 above). The check can fail because the JWT plugin
+    // has locked the account after failed sign-ins; tell the user that instead of "not updated".
+    if (jwtBody.includes('too_many_retries')) {
+      return NextResponse.json(
+        {
+          error:
+            'Your password was updated, but sign-in is temporarily locked after too many failed attempts. Please wait about 24 hours, then sign in with your new password. If you need help sooner, contact support.',
+        },
+        { status: 423 },
+      );
+    }
+
     return NextResponse.json({ error: 'Password could not be updated. Please try again or contact support.' }, { status: 500 });
   }
-
-  // Clear the reset token to prevent reuse
-  await fetch(`${WP_BASE}/wp-json/wp/v2/users/${uid}`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', Authorization: `Basic ${credentials}` },
-    body: JSON.stringify({ meta: { password_reset_requested_at: 0 } }),
-    cache: 'no-store',
-  }).catch(() => null);
 
   return NextResponse.json({ ok: true });
 }
