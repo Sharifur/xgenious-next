@@ -43,6 +43,18 @@ const nextConfig: NextConfig = {
         destination: '/black-friday',
         permanent: false,
       },
+      {
+        // Retired Rank Math page sitemap. Page URLs are in the Next.js sitemap.
+        source: '/page-sitemap.xml',
+        destination: '/sitemap.xml',
+        permanent: true,
+      },
+      {
+        // Retired Rank Math product sitemap. Product URLs are in the Next.js sitemap.
+        source: '/product-sitemap.xml',
+        destination: '/sitemap.xml',
+        permanent: true,
+      },
     ];
   },
   async rewrites() {
@@ -56,6 +68,14 @@ const nextConfig: NextConfig = {
           has: [{ type: 'header', key: 'accept', value: '.*text/markdown.*' }],
           destination: '/llms.txt',
         },
+        // Confirmed hard 404s with no replacement page. beforeFiles runs before
+        // the vercel.json `/:name-sitemap.xml` rewrite, which would otherwise
+        // proxy these names to a WordPress HTML 404. 410 tells Google they are gone.
+        { source: '/locations.kml', destination: '/api/seo-gone' },
+        { source: '/author-sitemap.xml', destination: '/api/seo-gone' },
+        { source: '/local-sitemap.xml', destination: '/api/seo-gone' },
+        { source: '/news-sitemap.xml', destination: '/api/seo-gone' },
+        { source: '/video-sitemap.xml', destination: '/api/seo-gone' },
       ],
       fallback: [
         {
