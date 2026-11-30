@@ -49,7 +49,7 @@ export async function GET(req: NextRequest) {
 
   // Set email_verified = 1
   await fetch(`${WP_BASE}/wp-json/wp/v2/users/${uid}`, {
-    method: 'PUT',
+    method: 'POST',
     headers: {
       'Content-Type': 'application/json',
       Authorization: `Basic ${credentials}`,

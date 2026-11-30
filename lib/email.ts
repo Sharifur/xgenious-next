@@ -26,14 +26,70 @@ export async function sendEmail(to: string, subject: string, html: string): Prom
   );
 }
 
+// Shared branded shell for customer-facing transactional emails.
+// Logo is the white wordmark, so it sits on the dark header band.
+function transactionalEmailHtml(opts: {
+  preheader: string;
+  heading: string;
+  intro: string;
+  ctaLabel: string;
+  link: string;
+  footnote: string;
+}): string {
+  const href = opts.link.replace(/&/g, '&amp;');
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>${opts.heading}</title>
+</head>
+<body style="margin:0;padding:0;background:#F5F6F8;font-family:Helvetica,Arial,sans-serif;color:#0F1112">
+  <div style="display:none;max-height:0;overflow:hidden;opacity:0">${opts.preheader}</div>
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#F5F6F8">
+    <tr><td align="center" style="padding:32px 16px">
+      <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:560px;background:#ffffff;border-radius:12px;overflow:hidden">
+        <tr><td style="background:#0F1112;padding:24px 32px" align="left">
+          <a href="${BASE_URL}" style="text-decoration:none">
+            <img src="${BASE_URL}/xgenious-logo-footer.png" width="110" height="33" alt="Xgenious" style="display:block;border:0;outline:none;width:110px;height:auto">
+          </a>
+        </td></tr>
+        <tr><td style="padding:36px 32px 8px 32px">
+          <h1 style="margin:0 0 12px 0;font-size:24px;line-height:1.3;color:#0F1112">${opts.heading}</h1>
+          <p style="margin:0;font-size:16px;line-height:1.6;color:#4b5563">${opts.intro}</p>
+        </td></tr>
+        <tr><td style="padding:24px 32px 8px 32px">
+          <a href="${href}" style="display:inline-block;padding:14px 28px;background:#ec7161;color:#ffffff;text-decoration:none;border-radius:8px;font-size:16px;font-weight:600">${opts.ctaLabel}</a>
+        </td></tr>
+        <tr><td style="padding:16px 32px 8px 32px">
+          <p style="margin:0;font-size:13px;line-height:1.5;color:#6b7280">If the button doesn't work, copy and paste this link into your browser:<br>
+            <a href="${href}" style="color:#F26B4E;word-break:break-all">${href}</a></p>
+        </td></tr>
+        <tr><td style="padding:24px 32px 32px 32px">
+          <p style="margin:0;font-size:13px;line-height:1.5;color:#9ca3af">${opts.footnote}</p>
+        </td></tr>
+        <tr><td style="background:#FFE8E1;padding:20px 32px;font-size:12px;line-height:1.6;color:#6b7280" align="center">
+          <strong style="color:#0F1112">Xgenious</strong><br>
+          <a href="${BASE_URL}" style="color:#F26B4E;text-decoration:none">xgenious.com</a> &middot;
+          <a href="${BASE_URL}/contact" style="color:#F26B4E;text-decoration:none">Contact support</a>
+        </td></tr>
+      </table>
+      <p style="margin:16px 0 0 0;font-size:12px;color:#9ca3af">You're receiving this because of activity on your Xgenious account.</p>
+    </td></tr>
+  </table>
+</body>
+</html>`;
+}
+
 export function verificationEmailHtml(link: string): string {
-  return `
-    <div style="font-family:sans-serif;max-width:500px;margin:0 auto;padding:32px">
-      <h2 style="color:#0F1112">Verify your email</h2>
-      <p style="color:#555">Click the button below to verify your email address. This link expires in 24 hours.</p>
-      <a href="${link}" style="display:inline-block;margin-top:16px;padding:12px 24px;background:#ec7161;color:#fff;text-decoration:none;border-radius:8px;font-weight:600">Verify email</a>
-      <p style="margin-top:24px;color:#999;font-size:13px">If you didn't create an account, you can ignore this email.</p>
-    </div>`;
+  return transactionalEmailHtml({
+    preheader: 'Verify your email to finish setting up your Xgenious account.',
+    heading: 'Verify your email',
+    intro: 'Welcome to Xgenious! Confirm your email address to activate your account. This link expires in 24 hours.',
+    ctaLabel: 'Verify email',
+    link,
+    footnote: "If you didn't create an account, you can safely ignore this email.",
+  });
 }
 
 export function crashReportEmailHtml(data: {
@@ -101,11 +157,12 @@ export function crashReportEmailHtml(data: {
 }
 
 export function resetEmailHtml(link: string): string {
-  return `
-    <div style="font-family:sans-serif;max-width:500px;margin:0 auto;padding:32px">
-      <h2 style="color:#0F1112">Reset your password</h2>
-      <p style="color:#555">Click the button below to set a new password. This link expires in 1 hour.</p>
-      <a href="${link}" style="display:inline-block;margin-top:16px;padding:12px 24px;background:#ec7161;color:#fff;text-decoration:none;border-radius:8px;font-weight:600">Reset password</a>
-      <p style="margin-top:24px;color:#999;font-size:13px">If you didn't request a password reset, you can ignore this email.</p>
-    </div>`;
+  return transactionalEmailHtml({
+    preheader: 'Reset your Xgenious password. This link expires in 1 hour.',
+    heading: 'Reset your password',
+    intro: 'We received a request to reset the password for your Xgenious account. Click the button below to choose a new one. This link expires in 1 hour.',
+    ctaLabel: 'Reset password',
+    link,
+    footnote: "If you didn't request a password reset, you can safely ignore this email. Your password won't change.",
+  });
 }
