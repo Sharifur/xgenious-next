@@ -1383,7 +1383,7 @@ export const TOOLS: FreeTool[] = [
     tier: 2,
     color: '#f26b4e',
     lightColor: '#fff1ee',
-    metaTitle: 'Attendance Percentage Calculator | Xgenious',
+    metaTitle: 'Free Attendance Percentage Calculator: 75% Minimum Check',
     metaDescription: 'Calculate student attendance percentage from days present and total school days. Check if minimum 75% or custom threshold is met. Free, no login, instant.',
     keywords: ['attendance percentage calculator', 'student attendance calculator free', 'attendance calculator online', 'calculate attendance percentage', 'school attendance tracker', 'attendance percentage formula'],
     h1: 'Free Attendance Percentage Calculator — Check Minimum Requirement',
