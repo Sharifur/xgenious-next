@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import RegionalProof from '@/components/sections/RegionalProof';
 import Hero from './_components/Hero';
 import AIServices from './_components/AIServices';
 import AgentWorkflow from './_components/AgentWorkflow';
@@ -95,6 +96,8 @@ const serviceSchema = {
     { '@type': 'Country', name: 'United Kingdom' },
     { '@type': 'Country', name: 'United States' },
     { '@type': 'Country', name: 'United Arab Emirates' },
+    { '@type': 'Country', name: 'Brazil' },
+    { '@type': 'Country', name: 'Portugal' },
     { '@type': 'Country', name: 'Bangladesh' },
   ],
   hasOfferCatalog: {
@@ -148,6 +151,7 @@ export default function AiAgentDevelopmentPage() {
       <CaseStudies />
       <Pricing />
       <BookCall />
+      <RegionalProof service="ai" dark heading="Who we work with: teams building AI agents in the USA, UK, EU, Latin America and the Middle East" />
       <FAQ faqs={faqItems} badge="Frequently Asked Questions" title="Real Questions. Real Answers." description="The questions every AI buyer actually asks. If yours isn't here, ask it on the call — we'll answer it honestly." dark />
       <CTASection />
     </>

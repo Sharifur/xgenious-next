@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import RegionalProof from '@/components/sections/RegionalProof';
 import Hero from './_components/Hero';
 import ProofCards from './_components/ProofCards';
 import WhatWeBuild from './_components/WhatWeBuild';
@@ -99,6 +100,8 @@ const serviceSchema = {
     { '@type': 'Country', name: 'United Kingdom' },
     { '@type': 'Country', name: 'United States' },
     { '@type': 'Country', name: 'United Arab Emirates' },
+    { '@type': 'Country', name: 'Brazil' },
+    { '@type': 'Country', name: 'Portugal' },
     { '@type': 'Country', name: 'Bangladesh' },
   ],
   hasOfferCatalog: {
@@ -148,6 +151,7 @@ export default function SaasDevelopmentPage() {
       <Pricing />
       <TechStack />
       <Testimonials />
+      <RegionalProof service="saas" heading="Who we work with: SaaS founders in the USA, UK, EU, Latin America and the Middle East" />
       <BookCall />
       <FAQ faqs={faqItems} badge="Frequently Asked Questions" title="Real Questions. Real Answers." description="The questions every SaaS buyer actually asks. If yours isn't here, ask it on the call — we'll answer it honestly." />
       <CTASection />

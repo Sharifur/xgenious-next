@@ -166,10 +166,10 @@ export default function TechStack() {
         <div className="flex flex-col items-center gap-4 text-center max-w-[621px]">
           <SectionBadge variant="dark">Tech Stack</SectionBadge>
           <h2 className="text-white font-semibold text-[26px] leading-[34px] sm:text-[34px] sm:leading-[42px] lg:text-[44px] lg:leading-[52px]">
-            Modern Stack, Optimised for Speed
+            Web App Tech Stack: React, Next.js and Laravel
           </h2>
           <p className="font-normal" style={{ fontSize: 16, lineHeight: '24px', color: '#b9bac0' }}>
-            No logo-salad. Each layer picked for a reason we&apos;re happy to defend.
+            We choose the stack around your workflow, your integrations and the team that will maintain the app after launch.
           </p>
         </div>
 

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import RegionalProof from '@/components/sections/RegionalProof';
 import Hero from './_components/Hero';
 import TrustedBy from '@/components/sections/TrustedBy';
 import WhyChooseUs from './_components/WhyChooseUs';
@@ -89,6 +90,8 @@ const serviceSchema = {
     { '@type': 'Country', name: 'United Kingdom' },
     { '@type': 'Country', name: 'United States' },
     { '@type': 'Country', name: 'United Arab Emirates' },
+    { '@type': 'Country', name: 'Brazil' },
+    { '@type': 'Country', name: 'Portugal' },
     { '@type': 'Country', name: 'Bangladesh' },
   ],
   hasOfferCatalog: {
@@ -139,6 +142,7 @@ export default function AppDevelopmentPage() {
       <CaseStudies />
       <TechStack />
       <BookCall />
+      <RegionalProof service="mobile" heading="Who we work with: mobile app clients in the USA, UK, EU, Latin America and the Middle East" />
       <FAQ faqs={faqItems} badge="Frequently Asked Questions" title="Real Questions. Real Answers." description="The questions every app buyer actually asks. If yours isn't here, ask it on the call — we'll answer it honestly." />
       <CTASection />
     </>

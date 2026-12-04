@@ -63,7 +63,7 @@ export default function Hero() {
 
           <h1 className="text-[#181818] font-semibold text-[32px] leading-[40px] sm:text-[48px] sm:leading-[56px] lg:text-[72px] lg:leading-[80px] max-w-[1050px]">
             <span className="lg:whitespace-nowrap">Custom SaaS Development</span>{' '}<br />
-            <em className="font-medium italic">Built to Run, Not Just to Launch</em>
+            <em className="font-medium italic">Company</em>
           </h1>
 
           <p className="text-[#2F2F2F] text-[14px] leading-[21px] sm:text-[16px] sm:leading-6 lg:text-[18px] lg:leading-[27px] max-w-[650px]">
