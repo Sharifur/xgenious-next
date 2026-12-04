@@ -56,7 +56,7 @@ const serviceSchema = {
   '@id': 'https://xgenious.com/saas-mvp-development#service',
   name: 'SaaS MVP Development',
   serviceType: 'SaaS MVP Development',
-  description: 'Fixed-price SaaS and software MVPs — shipped in 4–16 weeks. Production-grade code that scales. Not throwaway prototype code. From $2,500.',
+  description: 'Fixed-price SaaS and software MVPs — shipped in 4–16 weeks. Production-grade code that scales. Not throwaway prototype code.',
   url: 'https://xgenious.com/saas-mvp-development',
   provider: {
     '@type': 'Organization',
@@ -78,25 +78,16 @@ const serviceSchema = {
         '@type': 'Offer',
         name: 'MVP Starter',
         description: 'Single-use-case web app, React/Next.js, REST API, PostgreSQL, deployed to production. 2–4 weeks.',
-        price: '2500',
-        priceCurrency: 'USD',
-        priceSpecification: { '@type': 'UnitPriceSpecification', price: '2500', priceCurrency: 'USD' },
       },
       {
         '@type': 'Offer',
         name: 'MVP Pro',
         description: 'Multi-feature product with payments, auth, admin dashboard, CI/CD, and observability. 6–10 weeks.',
-        price: '15000',
-        priceCurrency: 'USD',
-        priceSpecification: { '@type': 'UnitPriceSpecification', price: '15000', priceCurrency: 'USD' },
       },
       {
         '@type': 'Offer',
         name: 'MVP → Production Bridge',
         description: 'Multi-tenant SaaS or marketplace architecture, AI features, Flutter mobile app, GDPR-ready, 1-year support. Full fee credited toward Custom SaaS build. 10–16 weeks.',
-        price: '30000',
-        priceCurrency: 'USD',
-        priceSpecification: { '@type': 'UnitPriceSpecification', price: '30000', priceCurrency: 'USD' },
       },
     ],
   },
@@ -115,7 +106,7 @@ const breadcrumbSchema = {
 export const metadata: Metadata = {
   title: 'SaaS MVP Development — Ship in 6–10 Weeks',
   description:
-    'Custom SaaS and software MVPs from scratch. Fixed-price from $2,500, shipped in 4–16 weeks. Clean codebase that scales — not throwaway prototype code.',
+    'Custom SaaS and software MVPs from scratch, shipped in 4–16 weeks. Clean codebase that scales — not throwaway prototype code.',
   metadataBase: new URL(BASE_URL),
   alternates: {
     canonical: '/saas-mvp-development',
@@ -133,7 +124,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'SaaS MVP Development Company | Xgenious',
-    description: 'Real users in 6–10 weeks. Fixed-price from $2,500. Clean codebase that scales — not throwaway prototype code.',
+    description: 'Real users in 6–10 weeks. Clean codebase that scales — not throwaway prototype code.',
     images: ['/og-image.png'],
     site: '@xgenious1',
     creator: '@xgenious1',

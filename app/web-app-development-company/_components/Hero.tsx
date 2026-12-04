@@ -81,10 +81,10 @@ export default function Hero() {
           <h1 className="text-[#181818] font-bold text-[36px] leading-[44px] sm:text-[52px] sm:leading-[60px] lg:text-[72px] lg:leading-[80px]">
             Custom Web App{' '}
             <br />
-            <em className="font-semibold italic">Development for B2B Portals & Internal Tools</em>
+            <em className="font-semibold italic">Development Company</em>
           </h1>
           <p className="text-[#2f2f2f] font-normal text-[15px] sm:text-[17px] lg:text-[18px] leading-[24px] sm:leading-[26px] lg:leading-[27px] max-w-[560px] sm:max-w-[620px]">
-            Ship a B2B portal, internal tool, or enterprise platform in 2–16 weeks, from $2,500. Built on React, Next.js and Laravel — audit logs and GDPR-ready on day one.
+            Ship a B2B portal, internal tool, or enterprise platform in 2–16 weeks. Built on React, Next.js and Laravel — audit logs and GDPR-ready on day one.
           </p>
         </div>
 
@@ -93,8 +93,8 @@ export default function Hero() {
           <Button href="/contact" variant="coral" icon={<ArrowIcon />}>
             Start Your Project
           </Button>
-          <Button href="#pricing" variant="outline" icon={<ArrowIcon />}>
-            View Packages
+          <Button href="/contact" variant="outline" icon={<ArrowIcon />}>
+            Get a quote
           </Button>
         </div>
 

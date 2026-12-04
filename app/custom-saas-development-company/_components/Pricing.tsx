@@ -4,7 +4,6 @@ import ServicePricing, { type PricingPlan } from '@/components/sections/ServiceP
 const plans: PricingPlan[] = [
   {
     name: 'SaaS Starter',
-    price: '$3k',
     timeline: '3–5 Weeks · 1 Sprint cycle',
     bestFor: 'Single-feature SaaS, early validation builds, bolt-on SaaS modules, or proof-of-concept builds.',
     features: [
@@ -15,14 +14,13 @@ const plans: PricingPlan[] = [
       'GDPR DPA + privacy policy',
       '30-day post-launch support',
     ],
-    cta: 'Start with Starter',
+    cta: 'Get a quote',
     ctaHref: '/contact',
     dark: false,
     popular: false,
   },
   {
     name: 'SaaS Pro',
-    price: '$15k',
     timeline: '10–12 Weeks · 2 Sprint cycles',
     bestFor: 'Full multi-tenant SaaS MVPs, subscription platforms, and B2B SaaS products going to market.',
     features: [
@@ -33,14 +31,13 @@ const plans: PricingPlan[] = [
       'GDPR DPA + HIPAA-ready architecture',
       '6-month post-launch support',
     ],
-    cta: 'Start with Pro',
+    cta: 'Get a quote',
     ctaHref: '/contact',
     dark: true,
     popular: true,
   },
   {
     name: 'SaaS Scale',
-    price: '$35k',
     timeline: '14–20 Weeks · 3+ Sprint cycles',
     bestFor: 'Production-grade SaaS with compliance, AI features, mobile apps, and GCC or enterprise billing.',
     features: [
@@ -53,7 +50,7 @@ const plans: PricingPlan[] = [
       'Pen test + compliance sign-off',
       '1-year post-launch support',
     ],
-    cta: 'Discuss Your SaaS',
+    cta: 'Get a quote',
     ctaHref: '/contact',
     dark: false,
     popular: false,

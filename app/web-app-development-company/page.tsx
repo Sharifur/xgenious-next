@@ -55,7 +55,7 @@ const BASE_URL = 'https://xgenious.com';
 export const metadata: Metadata = {
   title: { absolute: 'Custom Web App Development Company | Xgenious' },
   description:
-    'Custom web apps for B2B portals, internal tools, and enterprise platforms. Fixed-price from $2,500. 2–16 weeks. GDPR-ready on day one.',
+    'Custom web apps for B2B portals, internal tools, and enterprise platforms. 2–16 weeks. GDPR-ready on day one.',
   metadataBase: new URL(BASE_URL),
   alternates: {
     canonical: '/web-app-development-company',
@@ -87,7 +87,7 @@ const serviceSchema = {
   '@id': 'https://xgenious.com/web-app-development-company#service',
   name: 'Custom Web App Development',
   serviceType: 'Custom Web App Development',
-  description: 'From-scratch web apps, B2B portals, internal tools, and enterprise platforms. Fixed-price from $2,500. React, Next.js, Laravel, PostgreSQL. GDPR-ready on day one.',
+  description: 'From-scratch web apps, B2B portals, internal tools, and enterprise platforms. React, Next.js, Laravel, PostgreSQL. GDPR-ready on day one.',
   url: 'https://xgenious.com/web-app-development-company',
   provider: {
     '@type': 'Organization',
@@ -108,25 +108,16 @@ const serviceSchema = {
         '@type': 'Offer',
         name: 'Starter',
         description: 'Single-use-case web application. 2–4 weeks.',
-        price: '2500',
-        priceCurrency: 'USD',
-        priceSpecification: { '@type': 'UnitPriceSpecification', price: '2500', priceCurrency: 'USD' },
       },
       {
         '@type': 'Offer',
         name: 'Pro',
         description: 'Multi-feature app with payments, auth, and integrations. 6–10 weeks.',
-        price: '15000',
-        priceCurrency: 'USD',
-        priceSpecification: { '@type': 'UnitPriceSpecification', price: '15000', priceCurrency: 'USD' },
       },
       {
         '@type': 'Offer',
         name: 'Scale',
         description: 'Enterprise platform with multi-tenancy, AI, and compliance. 10–16 weeks.',
-        price: '30000',
-        priceCurrency: 'USD',
-        priceSpecification: { '@type': 'UnitPriceSpecification', price: '30000', priceCurrency: 'USD' },
       },
     ],
   },
