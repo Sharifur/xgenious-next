@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import RegionalProof from '@/components/sections/RegionalProof';
 import Hero from './_components/Hero';
 import TrustedBy from '@/components/sections/TrustedBy';
 import AboutSection from './_components/AboutSection';
@@ -68,6 +69,8 @@ const serviceSchema = {
     { '@type': 'Country', name: 'United Kingdom' },
     { '@type': 'Country', name: 'United States' },
     { '@type': 'Country', name: 'United Arab Emirates' },
+    { '@type': 'Country', name: 'Brazil' },
+    { '@type': 'Country', name: 'Portugal' },
     { '@type': 'Country', name: 'Bangladesh' },
   ],
   hasOfferCatalog: {
@@ -150,6 +153,7 @@ export default function MvpDevelopmentPage() {
       <Pricing />
       <WhyMVP />
       <Testimonials />
+      <RegionalProof service="mvp" heading="Who we work with: MVP founders in the USA, UK, EU, Latin America and the Middle East" />
       <BookingCTA />
       <FAQ
         faqs={faqItems}

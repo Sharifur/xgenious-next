@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import RegionalProof from '@/components/sections/RegionalProof';
 import Hero from './_components/Hero';
 import WhatWeBuild from './_components/WhatWeBuild';
 import HowWeWork from '@/components/sections/HowWeWork';
@@ -99,6 +100,8 @@ const serviceSchema = {
     { '@type': 'Country', name: 'United Kingdom' },
     { '@type': 'Country', name: 'United States' },
     { '@type': 'Country', name: 'United Arab Emirates' },
+    { '@type': 'Country', name: 'Brazil' },
+    { '@type': 'Country', name: 'Portugal' },
   ],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
@@ -147,6 +150,7 @@ export default function WebAppDevelopmentPage() {
       <Pricing />
       <TechStack />
       <Testimonials />
+      <RegionalProof service="webapp" heading="Who we work with: teams building custom web apps in the USA, UK, EU, Latin America and the Middle East" />
       <BookCall />
       <FAQ faqs={faqItems} badge="Frequently Asked Questions" title="Real Questions. Real Answers." description="The questions every web app buyer actually asks. If yours isn't here, ask it on the call — we'll answer it honestly." />
       <CTASection />

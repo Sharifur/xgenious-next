@@ -95,7 +95,7 @@ export default function WhatWeBuild() {
           <SectionBadge>What We Build</SectionBadge>
           <div className="flex flex-col gap-4 items-center">
             <h2 className="text-[#0f1112] font-semibold text-[26px] leading-[34px] sm:text-[34px] sm:leading-[42px] lg:text-[44px] lg:leading-[52px]">
-              SaaS Engineering, End-to-End.
+              Custom SaaS Development Services, End-to-End.
             </h2>
             <p className="text-[#484848] font-normal text-[14px] leading-[21px] sm:text-[16px] sm:leading-6" style={{ maxWidth: 401 }}>
               Six capability lines across the full SaaS lifecycle. Pick one or work with us across all six.
