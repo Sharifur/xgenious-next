@@ -6,6 +6,7 @@ import VSComparison from './_components/VSComparison';
 import Capabilities from './_components/Capabilities';
 import WhyXgenious from './_components/WhyXgenious';
 import IndustryUseCases from './_components/IndustryUseCases';
+import IndustryDetails from './_components/IndustryDetails';
 import CaseStudies from './_components/CaseStudies';
 import Pricing from './_components/Pricing';
 import TechStack from './_components/TechStack';
@@ -133,7 +134,7 @@ const breadcrumbSchema = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://xgenious.com' },
-    { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://xgenious.com/#services' },
+    { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://xgenious.com/services' },
     { '@type': 'ListItem', position: 3, name: 'AI Agent Development', item: 'https://xgenious.com/ai-agent-development-services' },
   ],
 };
@@ -152,6 +153,7 @@ export default function AiAgentDevelopmentPage() {
       <TechStack />
       <Capabilities />
       <IndustryUseCases />
+      <IndustryDetails />
       <CaseStudies />
       <Pricing />
       <BookCall />

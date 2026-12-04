@@ -21,11 +21,13 @@ export interface DropdownItem {
 }
 
 export const servicesDropdown: DropdownItem[] = [
+  { label: 'All Services', href: '/services', description: 'SaaS, web, mobile, MVP, and AI agent development' },
   { label: 'Web App Development', href: '/web-app-development-company', description: 'B2B portals, dashboards & enterprise platforms' },
   { label: 'Mobile App Development', href: '/mobile-app-development', description: 'iOS, Android & cross-platform apps' },
   { label: 'SaaS Development', href: '/custom-saas-development-company', description: 'End-to-end SaaS products from MVP to scale' },
   { label: 'AI Agent Development', href: '/ai-agent-development-services', description: 'Custom AI agents & workflow automation' },
   { label: 'MVP Development', href: '/saas-mvp-development', description: 'Working product in 6–8 weeks, built to scale' },
+  { label: 'Case Studies', href: '/case-studies', description: 'Shipped products and client builds' },
 ];
 
 export const productsDropdown: DropdownItem[] = [

@@ -704,7 +704,7 @@ export default function SaasCalculatorsPage() {
               {
                 label: 'AI Agents for SaaS',
                 desc: 'AI-powered automation for support, onboarding, and revenue ops.',
-                href: '/ai-agents-for-saas',
+                href: '/ai-agent-development-services#industry-saas',
               },
               {
                 label: 'All Free Tools',

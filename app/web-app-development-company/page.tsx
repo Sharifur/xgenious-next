@@ -137,7 +137,7 @@ const breadcrumbSchema = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://xgenious.com' },
-    { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://xgenious.com/#services' },
+    { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://xgenious.com/services' },
     { '@type': 'ListItem', position: 3, name: 'Web App Development', item: 'https://xgenious.com/web-app-development-company' },
   ],
 };
