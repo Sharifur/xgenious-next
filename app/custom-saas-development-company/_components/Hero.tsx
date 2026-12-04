@@ -68,7 +68,7 @@ export default function Hero() {
 
           <p className="text-[#2F2F2F] text-[14px] leading-[21px] sm:text-[16px] sm:leading-6 lg:text-[18px] lg:leading-[27px] max-w-[650px]">
             For founders and mid-market teams who need a real SaaS — not a script. Multi-tenant architecture,
-            subscription billing, GDPR and HIPAA-ready by default. Fixed-price from $3k, built by a team running
+            subscription billing, GDPR and HIPAA-ready by default. Fixed-price builds by a team running
             7 SaaS products with 13,000+ active users.
           </p>
 
@@ -76,8 +76,8 @@ export default function Hero() {
             <Button href="/contact" variant="coral" icon={<ArrowIcon />}>
               Start Your Project
             </Button>
-            <Button href="#pricing" variant="outline" icon={<ArrowIcon />}>
-              View SaaS Packages
+            <Button href="/contact" variant="outline" icon={<ArrowIcon />}>
+              Get a quote
             </Button>
           </div>
         </div>

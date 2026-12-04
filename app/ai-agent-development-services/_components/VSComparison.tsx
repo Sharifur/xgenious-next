@@ -62,7 +62,7 @@ const columns = [
     breaksWhen: [
       'Your workflow is genuinely just if-this-then-that — use Zapier',
       'You need a throwaway demo in 24h — use a no-code builder',
-      'Budget is under $1,500 — we\'ll tell you upfront',
+      'Your budget is below what a production build needs — we\'ll tell you upfront',
     ],
     verdict: 'We\'re not the right call for everything. When we\'re not, we\'ll say so on the first call.',
     verdictColor: '#ec7161',

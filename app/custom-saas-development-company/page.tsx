@@ -55,7 +55,7 @@ const BASE_URL = 'https://xgenious.com';
 export const metadata: Metadata = {
   title: { absolute: 'Custom SaaS Development Company | Xgenious' },
   description:
-    'Custom SaaS built from scratch — multi-tenant, subscription billing, GDPR & HIPAA-ready. Fixed-price from $3K. Built by a team running 7 SaaS products.',
+    'Custom SaaS built from scratch — multi-tenant, subscription billing, GDPR & HIPAA-ready. Built by a team running 7 SaaS products.',
   metadataBase: new URL(BASE_URL),
   alternates: {
     canonical: '/custom-saas-development-company',
@@ -87,7 +87,7 @@ const serviceSchema = {
   '@id': 'https://xgenious.com/custom-saas-development-company#service',
   name: 'Custom SaaS Development',
   serviceType: 'Custom SaaS Development',
-  description: 'From-scratch SaaS — multi-tenant architecture, subscription billing, GDPR & HIPAA-ready. Fixed-price from $3k. Shipped by a team running 7 SaaS products with 13,000+ users.',
+  description: 'From-scratch SaaS — multi-tenant architecture, subscription billing, GDPR & HIPAA-ready. Shipped by a team running 7 SaaS products with 13,000+ users.',
   url: 'https://xgenious.com/custom-saas-development-company',
   provider: {
     '@type': 'Organization',
@@ -109,25 +109,16 @@ const serviceSchema = {
         '@type': 'Offer',
         name: 'SaaS Starter',
         description: 'Single-tenant SaaS, up to 2 user roles, Stripe payments, GDPR DPA. 3–5 weeks.',
-        price: '3000',
-        priceCurrency: 'USD',
-        priceSpecification: { '@type': 'UnitPriceSpecification', price: '3000', priceCurrency: 'USD' },
       },
       {
         '@type': 'Offer',
         name: 'SaaS Pro',
         description: 'Multi-tenant SaaS, subscription billing, admin dashboard, HIPAA-ready. 10–12 weeks.',
-        price: '15000',
-        priceCurrency: 'USD',
-        priceSpecification: { '@type': 'UnitPriceSpecification', price: '15000', priceCurrency: 'USD' },
       },
       {
         '@type': 'Offer',
         name: 'SaaS Scale',
         description: 'Production SaaS with SSO, AI integration, Flutter mobile app, SOC 2-ready. 14–20 weeks.',
-        price: '35000',
-        priceCurrency: 'USD',
-        priceSpecification: { '@type': 'UnitPriceSpecification', price: '35000', priceCurrency: 'USD' },
       },
     ],
   },
@@ -138,7 +129,7 @@ const breadcrumbSchema = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://xgenious.com' },
-    { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://xgenious.com/#services' },
+    { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://xgenious.com/services' },
     { '@type': 'ListItem', position: 3, name: 'Custom SaaS Development', item: 'https://xgenious.com/custom-saas-development-company' },
   ],
 };

@@ -4,7 +4,8 @@ import Button, { ArrowIcon } from '@/components/ui/Button';
 
 export type PricingPlan = {
   name: string;
-  price: string;
+  /** Omit to hide the price and show a "Get a quote" label instead. */
+  price?: string;
   timeline: string;
   bestFor: string;
   features: string[];
@@ -51,12 +52,21 @@ function PlanCard({ name, price, timeline, bestFor, features, cta, ctaHref, dark
           {name}
         </p>
 
-        <div className="flex flex-col gap-0.5">
-          <span className="font-normal text-[13px]" style={{ color: subtextColor }}>Start from</span>
-          <span className="font-semibold" style={{ fontSize: 36, lineHeight: '44px', color: (dark || isLightOnDark) ? '#fff' : '#0f1112' }}>
-            {price}
-          </span>
-        </div>
+        {price ? (
+          <div className="flex flex-col gap-0.5">
+            <span className="font-normal text-[13px]" style={{ color: subtextColor }}>Start from</span>
+            <span className="font-semibold" style={{ fontSize: 36, lineHeight: '44px', color: (dark || isLightOnDark) ? '#fff' : '#0f1112' }}>
+              {price}
+            </span>
+          </div>
+        ) : (
+          <div className="flex flex-col gap-0.5">
+            <span className="font-normal text-[13px]" style={{ color: subtextColor }}>Custom scope</span>
+            <span className="font-semibold" style={{ fontSize: 28, lineHeight: '36px', color: (dark || isLightOnDark) ? '#fff' : '#0f1112' }}>
+              Get a quote
+            </span>
+          </div>
+        )}
 
         <div className="flex items-center gap-2">
           {/* eslint-disable-next-line @next/next/no-img-element */}

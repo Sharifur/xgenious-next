@@ -8,9 +8,9 @@ const CARDS = [
   },
   {
     icon: '/site-images/saas-dev/dollar-icon.svg',
-    title: 'From $5k',
+    title: 'Get a quote',
     subtitle: 'Transparent packages',
-    body: 'Fixed-price SaaS builds starting at $5k. Scope published before a single line is written — no mid-sprint surprises.',
+    body: 'Fixed-price SaaS builds quoted after a scoping call. Scope published before a single line is written — no mid-sprint surprises.',
     glowDelay: '2s',
   },
   {

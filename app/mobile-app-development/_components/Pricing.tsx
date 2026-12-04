@@ -3,7 +3,6 @@ import ServicePricing, { type PricingPlan } from '@/components/sections/ServiceP
 const plans: PricingPlan[] = [
   {
     name: 'App Starter',
-    price: '$2,000',
     timeline: '2–4 Weeks',
     bestFor: 'Single-screen utilities, companion apps, MVP prototypes, and add-ons to existing platforms.',
     features: [
@@ -13,14 +12,13 @@ const plans: PricingPlan[] = [
       'App Store + Play Store submission',
       '30-day post-launch support',
     ],
-    cta: 'Start with Starter',
+    cta: 'Get a quote',
     ctaHref: '/contact',
     dark: false,
     popular: false,
   },
   {
     name: 'App Pro',
-    price: '$10,000',
     timeline: '6–10 Weeks',
     bestFor: 'Marketplace apps, booking platforms, and customer-facing B2B apps.',
     features: [
@@ -32,14 +30,13 @@ const plans: PricingPlan[] = [
       'App Store + Play Store submission',
       '6-month post-launch support',
     ],
-    cta: 'Start with Pro',
+    cta: 'Get a quote',
     ctaHref: '/contact',
     dark: true,
     popular: true,
   },
   {
     name: 'App Scale',
-    price: '$25,000',
     timeline: '12–16 Weeks',
     bestFor: 'Full-featured platforms, native iOS/Android requirements, offline-first or compliance-heavy builds.',
     features: [
@@ -53,7 +50,7 @@ const plans: PricingPlan[] = [
       'App Store + Play Store submission',
       '1-year post-launch support',
     ],
-    cta: 'Discuss Your App',
+    cta: 'Get a quote',
     ctaHref: '/contact',
     dark: false,
     popular: false,

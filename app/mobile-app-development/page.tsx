@@ -47,14 +47,14 @@ const BASE_URL = 'https://xgenious.com';
 
 export const metadata: Metadata = {
   title: 'Mobile App Development — iOS, Android & Flutter',
-  description: 'Custom iOS, Android and Flutter apps shipped to the App Store and Play Store. Fixed price from $2k, 4–16 weeks, GDPR-ready from day one.',
+  description: 'Custom iOS, Android and Flutter apps shipped to the App Store and Play Store. 4–16 weeks, GDPR-ready from day one.',
   metadataBase: new URL(BASE_URL),
   alternates: {
     canonical: '/mobile-app-development',
   },
   openGraph: {
     title: 'Mobile App Development — iOS, Android & Flutter | Xgenious',
-    description: 'Custom iOS, Android and Flutter apps shipped to the App Store and Play Store. Fixed price from $2k, 4–16 weeks, GDPR-ready from day one.',
+    description: 'Custom iOS, Android and Flutter apps shipped to the App Store and Play Store. 4–16 weeks, GDPR-ready from day one.',
     url: `${BASE_URL}/mobile-app-development`,
     siteName: 'Xgenious',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Mobile App Development Company | iOS, Android & Flutter | Xgenious' }],
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Mobile App Development — iOS, Android & Flutter | Xgenious',
-    description: 'Custom iOS, Android and Flutter apps shipped to the App Store and Play Store. Fixed price from $2k, 4–16 weeks, GDPR-ready from day one.',
+    description: 'Custom iOS, Android and Flutter apps shipped to the App Store and Play Store. 4–16 weeks, GDPR-ready from day one.',
     images: ['/og-image.png'],
     site: '@xgenious1',
     creator: '@xgenious1',
@@ -77,7 +77,7 @@ const serviceSchema = {
   '@id': 'https://xgenious.com/mobile-app-development#service',
   name: 'Mobile App Development',
   serviceType: 'Mobile App Development',
-  description: 'Custom iOS, Android, and Flutter apps shipped to the App Store and Play Store. Fixed-price from $2,000. 2–16 weeks. GDPR-ready on day one.',
+  description: 'Custom iOS, Android, and Flutter apps shipped to the App Store and Play Store. 2–16 weeks. GDPR-ready on day one.',
   url: 'https://xgenious.com/mobile-app-development',
   provider: {
     '@type': 'Organization',
@@ -99,25 +99,16 @@ const serviceSchema = {
         '@type': 'Offer',
         name: 'App Starter',
         description: 'Flutter cross-platform, up to 3 screens, App Store + Play Store submission. 2–4 weeks.',
-        price: '2000',
-        priceCurrency: 'USD',
-        priceSpecification: { '@type': 'UnitPriceSpecification', price: '2000', priceCurrency: 'USD' },
       },
       {
         '@type': 'Offer',
         name: 'App Pro',
         description: 'Up to 12 screens, 3 user roles, custom backend, Stripe payments. 6–10 weeks.',
-        price: '10000',
-        priceCurrency: 'USD',
-        priceSpecification: { '@type': 'UnitPriceSpecification', price: '10000', priceCurrency: 'USD' },
       },
       {
         '@type': 'Offer',
         name: 'App Scale',
         description: 'Full-featured platform, native Swift/Kotlin option, offline-first, GDPR compliance. 12–16 weeks.',
-        price: '25000',
-        priceCurrency: 'USD',
-        priceSpecification: { '@type': 'UnitPriceSpecification', price: '25000', priceCurrency: 'USD' },
       },
     ],
   },
@@ -128,7 +119,7 @@ const breadcrumbSchema = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://xgenious.com' },
-    { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://xgenious.com/#services' },
+    { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://xgenious.com/services' },
     { '@type': 'ListItem', position: 3, name: 'Mobile App Development', item: 'https://xgenious.com/mobile-app-development' },
   ],
 };

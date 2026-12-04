@@ -92,14 +92,14 @@ type Industry = {
 };
 
 const INDUSTRIES: Industry[] = [
-  { icon: <SaaSIcon />,       industry: 'SaaS',            useCases: 'Onboarding Automation • Churn Prevention',  image: '/products/helpnest.png', href: '/ai-agents-for-saas' },
-  { icon: <RealEstateIcon />, industry: 'Real Estate',     useCases: 'Lead Nurturing • Market Insights',          image: '/products/nexelit.png',  href: '/ai-agents-for-real-estate' },
-  { icon: <EcommerceIcon />,  industry: 'E-Commerce',      useCases: 'Cart Recovery • Personalisation',           image: '/products/nazmart.png',  href: '/ai-agents-for-ecommerce' },
-  { icon: <FinanceIcon />,    industry: 'Finance',         useCases: 'Fraud Detection • Customer Onboarding',     image: '/products/fundorex.png', href: '/ai-agents-for-finance' },
-  { icon: <HealthIcon />,     industry: 'Healthcare',      useCases: 'Patient Intake • Appointment Scheduling',   image: '/products/prohandy.png', href: '/ai-agents-for-healthcare' },
-  { icon: <EducationIcon />,  industry: 'Education',       useCases: 'Student Support • Content Generation',      image: '/products/xilancer.png', href: '/ai-agents-for-education' },
-  { icon: <LogisticsIcon />,  industry: 'Logistics',       useCases: 'Route Optimisation • Delivery Tracking',    image: null,                     href: '/ai-agents-for-logistics' },
-  { icon: <HRIcon />,         industry: 'HR & Recruiting', useCases: 'Resume Screening • Candidate Outreach',     image: null,                     href: '/ai-agents-for-hr-recruiting' },
+  { icon: <SaaSIcon />,       industry: 'SaaS',            useCases: 'Onboarding Automation • Churn Prevention',  image: '/products/helpnest.png', href: '/ai-agent-development-services#industry-saas' },
+  { icon: <RealEstateIcon />, industry: 'Real Estate',     useCases: 'Lead Nurturing • Market Insights',          image: '/products/nexelit.png',  href: '/ai-agent-development-services#industry-real-estate' },
+  { icon: <EcommerceIcon />,  industry: 'E-Commerce',      useCases: 'Cart Recovery • Personalisation',           image: '/products/nazmart.png',  href: '/ai-agent-development-services#industry-ecommerce' },
+  { icon: <FinanceIcon />,    industry: 'Finance',         useCases: 'Fraud Detection • Customer Onboarding',     image: '/products/fundorex.png', href: '/ai-agent-development-services#industry-finance' },
+  { icon: <HealthIcon />,     industry: 'Healthcare',      useCases: 'Patient Intake • Appointment Scheduling',   image: '/products/prohandy.png', href: '/ai-agent-development-services#industry-healthcare' },
+  { icon: <EducationIcon />,  industry: 'Education',       useCases: 'Student Support • Content Generation',      image: '/products/xilancer.png', href: '/ai-agent-development-services#industry-education' },
+  { icon: <LogisticsIcon />,  industry: 'Logistics',       useCases: 'Route Optimisation • Delivery Tracking',    image: null,                     href: '/ai-agent-development-services#industry-logistics' },
+  { icon: <HRIcon />,         industry: 'HR & Recruiting', useCases: 'Resume Screening • Candidate Outreach',     image: null,                     href: '/ai-agent-development-services#industry-hr-recruiting' },
 ];
 
 function IndustryCard({ icon, industry, useCases, image, href, decorative }: Industry & { decorative?: boolean }) {

@@ -503,19 +503,19 @@ export default function Hero() {
       {/* Content */}
       <div className="container-page px-4 sm:px-6 lg:px-0 flex flex-col items-center text-center gap-6 sm:gap-8 relative z-10">
         <h1 className="text-white font-bold text-[32px] leading-[40px] sm:text-[48px] sm:leading-[58px] lg:text-[72px] lg:leading-[82px] max-w-[850px]">
-          Your AI-Powered Digital{' '}
+          AI Agent Development{' '}
           <br />
-          <em className="font-semibold italic">Workforce</em>
+          <em className="font-semibold italic">Services</em>
         </h1>
         <p className="text-[#9ca3af] font-normal text-[14px] leading-[21px] sm:text-[16px] sm:leading-6 lg:text-[18px] lg:leading-[27px] max-w-[750px]">
-          Xgenious designs and deploys custom AI agents, multi-agent systems, and workflow automation — production-grade, enterprise-secure, and trained on your business logic. Not chatbots, not Zapier flows, not n8n pipelines. Agentic AI systems that reason, retrieve, and act. Fixed-price from $1,500.
+          Xgenious designs and deploys custom AI agents, multi-agent systems, and workflow automation — production-grade, enterprise-secure, and trained on your business logic. Not chatbots, not Zapier flows, not n8n pipelines. Agentic AI systems that reason, retrieve, and act.
         </p>
         <div className="flex items-center gap-[17px] flex-wrap justify-center">
           <Button href="/contact" variant="coral" icon={<ArrowIcon />}>
             Start Your AI Project
           </Button>
-          <Button href="#pricing" variant="outline" icon={<ArrowIcon />} className="!bg-transparent !border-white/40 !text-white hover:!border-[#ec7161]">
-            View Packages
+          <Button href="/contact" variant="outline" icon={<ArrowIcon />} className="!bg-transparent !border-white/40 !text-white hover:!border-[#ec7161]">
+            Get a quote
           </Button>
         </div>
       </div>

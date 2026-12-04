@@ -55,6 +55,48 @@ const nextConfig: NextConfig = {
         destination: '/sitemap.xml',
         permanent: true,
       },
+      // Retired industry landing pages. Content lives in the AI Agents by Industry
+      // section on /ai-agent-development-services. permanent → 308.
+      {
+        source: '/ai-agents-for-ecommerce',
+        destination: '/ai-agent-development-services#industry-ecommerce',
+        permanent: true,
+      },
+      {
+        source: '/ai-agents-for-education',
+        destination: '/ai-agent-development-services#industry-education',
+        permanent: true,
+      },
+      {
+        source: '/ai-agents-for-finance',
+        destination: '/ai-agent-development-services#industry-finance',
+        permanent: true,
+      },
+      {
+        source: '/ai-agents-for-healthcare',
+        destination: '/ai-agent-development-services#industry-healthcare',
+        permanent: true,
+      },
+      {
+        source: '/ai-agents-for-hr-recruiting',
+        destination: '/ai-agent-development-services#industry-hr-recruiting',
+        permanent: true,
+      },
+      {
+        source: '/ai-agents-for-logistics',
+        destination: '/ai-agent-development-services#industry-logistics',
+        permanent: true,
+      },
+      {
+        source: '/ai-agents-for-real-estate',
+        destination: '/ai-agent-development-services#industry-real-estate',
+        permanent: true,
+      },
+      {
+        source: '/ai-agents-for-saas',
+        destination: '/ai-agent-development-services#industry-saas',
+        permanent: true,
+      },
     ];
   },
   async rewrites() {

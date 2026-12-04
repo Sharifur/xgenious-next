@@ -149,26 +149,16 @@ function RiskPanel() {
    ══════════════════════════════════════════════════════════════════════════ */
 function BudgetPanel() {
   const [animating, setAnimating] = useState(false);
-  const [savings, setSavings] = useState(0);
 
   useEffect(() => {
-    setAnimating(false); setSavings(0);
-    const t = setTimeout(() => {
-      setAnimating(true);
-      let n = 0;
-      const id = setInterval(() => {
-        n += 750;
-        if (n >= 105000) { setSavings(105000); clearInterval(id); }
-        else setSavings(n);
-      }, 50);
-      return () => clearInterval(id);
-    }, 400);
+    setAnimating(false);
+    const t = setTimeout(() => setAnimating(true), 400);
     return () => clearTimeout(t);
   }, []);
 
   const bars = [
-    { label: 'Traditional', amount: '$120k', height: 200, color: '#fca5a5', textColor: '#dc2626' },
-    { label: 'With MVP',    amount: '$15k',  height: 36,  color: '#86efac', textColor: '#16a34a' },
+    { label: 'Traditional', amount: 'Full rebuild', height: 200, color: '#fca5a5', textColor: '#dc2626' },
+    { label: 'With MVP',    amount: 'Scoped quote', height: 36,  color: '#86efac', textColor: '#16a34a' },
   ];
 
   return (
@@ -196,9 +186,9 @@ function BudgetPanel() {
 
       {/* Savings */}
       <div className="flex flex-col items-center gap-0.5 bg-white rounded-[12px] px-6 py-3 shadow-sm">
-        <span className="text-[11px] text-[#6b7280]">You save up to</span>
-        <span className="font-bold text-[26px]" style={{ color: '#059669' }}>
-          ${savings.toLocaleString()}
+        <span className="text-[11px] text-[#6b7280]">Before work starts</span>
+        <span className="font-bold text-[20px]" style={{ color: '#059669' }}>
+          Scope is quoted
         </span>
       </div>
     </div>

@@ -40,6 +40,8 @@ const SERVICES = [
   { label: 'Mobile App Development', href: '/mobile-app-development' },
   { label: 'SaaS Development', href: '/custom-saas-development-company' },
   { label: 'AI Agent Development', href: '/ai-agent-development-services' },
+  { label: 'MVP Development', href: '/saas-mvp-development' },
+  { label: 'Case Studies', href: '/case-studies' },
 ];
 
 const LINKS = [
