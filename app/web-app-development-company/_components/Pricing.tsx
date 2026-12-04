@@ -3,7 +3,6 @@ import ServicePricing, { type PricingPlan } from '@/components/sections/ServiceP
 const plans: PricingPlan[] = [
   {
     name: 'Starter',
-    price: '$2,500',
     timeline: '2–4 Weeks',
     bestFor: 'Small internal tools, simple dashboards, single-workflow web apps, or existing project add-ons.',
     features: [
@@ -14,14 +13,13 @@ const plans: PricingPlan[] = [
       'GDPR DPA included',
       '30-day post-launch support',
     ],
-    cta: 'Start with Starter',
+    cta: 'Get a quote',
     ctaHref: '/contact',
     dark: false,
     popular: false,
   },
   {
     name: 'Growth',
-    price: '$8,000',
     timeline: '6–8 Weeks',
     bestFor: 'B2B portals, internal tools, client dashboards, and multi-role platforms with integrations.',
     features: [
@@ -33,14 +31,13 @@ const plans: PricingPlan[] = [
       'GDPR DPA + privacy policy',
       '6-month post-launch support',
     ],
-    cta: 'Start with Growth',
+    cta: 'Get a quote',
     ctaHref: '/contact',
     dark: true,
     popular: true,
   },
   {
     name: 'Scale',
-    price: '$20,000',
     timeline: '10–16 Weeks',
     bestFor: 'Enterprise platforms, legacy modernisations, compliance-heavy builds, and multi-tenant systems.',
     features: [
@@ -52,7 +49,7 @@ const plans: PricingPlan[] = [
       'AWS hosting + CI/CD pipeline',
       '1-year post-launch support',
     ],
-    cta: 'Discuss Your Build',
+    cta: 'Get a quote',
     ctaHref: '/contact',
     dark: false,
     popular: false,

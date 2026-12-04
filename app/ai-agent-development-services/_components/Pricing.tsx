@@ -3,7 +3,6 @@ import ServicePricing, { type PricingPlan } from '@/components/sections/ServiceP
 const plans: PricingPlan[] = [
   {
     name: 'Agent Validation',
-    price: '$1,500',
     timeline: '2–3 Weeks · 1 Sprint cycle',
     bestFor: 'Validate your AI use case before committing to the full build. 100% of the fee credits toward Agent Pro.',
     features: [
@@ -15,14 +14,13 @@ const plans: PricingPlan[] = [
       '14-day post-deploy support',
       '100% credited toward Agent Pro',
     ],
-    cta: 'Validate Your Use Case',
+    cta: 'Get a quote',
     ctaHref: '/contact',
     dark: false,
     popular: false,
   },
   {
     name: 'Agent Pro',
-    price: '$8,000',
     timeline: '6–8 Weeks · 2 Sprint cycles',
     bestFor: 'Multi-step workflow agents, customer support automation, or sales and ops agents with tool use.',
     features: [
@@ -35,14 +33,13 @@ const plans: PricingPlan[] = [
       'Eval harness + accuracy benchmarking',
       '30-day post-deploy support + 1 retainer month',
     ],
-    cta: 'Start with Pro',
+    cta: 'Get a quote',
     ctaHref: '/contact',
     dark: true,
     popular: true,
   },
   {
     name: 'Agent Enterprise',
-    price: '$25,000+',
     timeline: '12+ Weeks · 3+ Sprint cycles',
     bestFor: 'Multi-agent systems, enterprise-wide automation, compliance-heavy or high-volume production deployments.',
     features: [
@@ -55,7 +52,7 @@ const plans: PricingPlan[] = [
       'SLA-backed uptime commitment',
       '60-day post-deploy support + ongoing SRE retainer',
     ],
-    cta: 'Talk to Us',
+    cta: 'Get a quote',
     ctaHref: '/contact',
     dark: false,
     popular: false,

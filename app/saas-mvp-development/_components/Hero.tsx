@@ -33,15 +33,15 @@ export default function Hero() {
         <p className="text-[#9ca3af] text-[14px] leading-[22px] sm:text-[16px] sm:leading-[24px] lg:text-[18px] lg:leading-[28px] max-w-[640px]">
           Greenfield MVP development for pre-seed and seed-stage founders testing product-market fit.
           Real users in 6–10 weeks, validated metrics, and a clean codebase that scales into the
-          full SaaS — not throwaway prototype code. Fixed-price from $2,500.
+          full SaaS — not throwaway prototype code.
         </p>
 
         <div className="flex items-center gap-4 flex-wrap justify-center">
           <Button href="/contact" variant="coral" icon={<ArrowIcon />}>
             Build Your MVP
           </Button>
-          <Button href="#pricing" variant="outline" icon={<ArrowIcon />}>
-            View Packages
+          <Button href="/contact" variant="outline" icon={<ArrowIcon />}>
+            Get a quote
           </Button>
         </div>
       </div>

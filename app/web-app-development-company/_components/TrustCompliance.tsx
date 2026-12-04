@@ -44,11 +44,11 @@ export default function TrustCompliance() {
           <SectionBadge>Trust &amp; Compliance</SectionBadge>
           <div className="flex flex-col gap-4 items-center">
             <h2 className="text-[#0f1112] font-semibold text-[26px] leading-[34px] sm:text-[34px] sm:leading-[42px] lg:text-[44px] lg:leading-[52px]">
-              Security is Not a Phase Two Concern
+              Secure Web Apps for Your Users and Your Data
             </h2>
             <p className="text-[#484848] font-normal" style={{ fontSize: 16, lineHeight: '24px', maxWidth: 611 }}>
-              Every engagement ships a DPA. Every architecture ships with a threat model — an honest roadmap, not
-              marketing badges.
+              Client portals and internal tools hold customer records, contracts and staff data. We plan role-based access,
+              audit logs and a GDPR Data Processing Agreement into every custom web app from the first sprint.
             </p>
           </div>
         </div>
