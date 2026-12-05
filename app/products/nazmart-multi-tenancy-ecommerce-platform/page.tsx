@@ -85,15 +85,19 @@ export default function NazmartPage() {
       />
       <Pricing />
       <FAQ />
-      <RelatedGuides guides={[
-        { href: '/shopify-clone-script', label: 'Shopify clone script: what you get', blurb: 'How Nazmart runs the Shopify business model on your own server, with pricing and hosting answers.' },
-        { href: '/best-multi-tenant-ecommerce-saas-scripts', label: 'Nazmart vs 8 other multi-tenant platforms', blurb: 'Botble, TLCommerce, WorkDo, Bagisto and more, compared by price, sales and update date.' },
-        { href: '/nazmart-vs-botble-ecommerce-saas', label: 'Nazmart vs Botble Ecommerce SaaS', blurb: 'Two Laravel multi-tenant platforms: merchant features, API, hosting and the licence you need to charge tenants.' },
-        { href: '/nazmart-vs-tlcommerce-saas', label: 'Nazmart vs TLCommerce SaaS', blurb: 'Price, Regular vs Extended licence limits and update history.' },
-        { href: '/how-to-start-an-ecommerce-saas-business', label: 'How to start an ecommerce SaaS business', blurb: 'Niche, hosting, pricing and the first 50 stores, step by step.' },
-        { href: '/free-tools/ecommerce-saas-revenue-calculator', label: 'Ecommerce SaaS revenue calculator', blurb: 'Model stores, plans, churn and profit before you launch.' },
-        { href: '/ecommerce-php-script', label: 'Compare Nazmart with other eCommerce PHP scripts', blurb: 'Side-by-side pricing, features and hosting needs for the 10 leading Laravel and PHP eCommerce scripts.' },
-      ]} />
+      <RelatedGuides
+        heading="Guides and comparisons"
+        guides={[
+          { href: '/nazmart-vs-tlcommerce-saas', label: 'Nazmart vs TLCommerce SaaS: Which Multi-Tenant Script Wins?', blurb: 'Price, Regular vs Extended licence limits and update history.' },
+          { href: '/nazmart-vs-botble-ecommerce-saas', label: 'Nazmart vs Botble Ecommerce SaaS: Honest Comparison (2026)', blurb: 'Two Laravel multi-tenant platforms: merchant features, API, hosting and the licence you need to charge tenants.' },
+          { href: '/best-multi-tenant-ecommerce-saas-scripts', label: 'Multi-Tenant Ecommerce SaaS Scripts: 9 Best for 2026', blurb: 'Botble, TLCommerce, WorkDo, Bagisto and more, compared by price, sales and update date.' },
+          { href: '/multi-vendor-vs-multi-tenant-ecommerce', label: 'Multi-Vendor vs Multi-Tenant Ecommerce: The Real Difference', blurb: 'One store with many sellers, or many stores on one system: how each model earns and which one fits your plan.' },
+          { href: '/how-to-start-an-ecommerce-saas-business', label: 'How to Start an Ecommerce SaaS Business Like Shopify (2026 Guide)', blurb: 'Niche, hosting, pricing and the first 50 stores, step by step.' },
+          { href: '/shopify-clone-script', label: 'Shopify clone script: what you get', blurb: 'How Nazmart runs the Shopify business model on your own server, with pricing and hosting answers.' },
+          { href: '/free-tools/ecommerce-saas-revenue-calculator', label: 'Ecommerce SaaS revenue calculator', blurb: 'Model stores, plans, churn and profit before you launch.' },
+          { href: '/ecommerce-php-script', label: 'Compare Nazmart with other eCommerce PHP scripts', blurb: 'Side-by-side pricing, features and hosting needs for the 10 leading Laravel and PHP eCommerce scripts.' },
+        ]}
+      />
       <BundleValueNudge
         productName="Nazmart"
         regularPrice={REGULAR_PRICE}

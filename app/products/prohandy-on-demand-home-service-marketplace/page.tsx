@@ -79,11 +79,15 @@ export default function ProhandyPage() {
       <Pricing />
       <FAQ />
       <RelatedGuides
+        heading="Guides and comparisons"
         guides={[
+          { href: '/prohandy-vs-demandium', label: 'ProHandy vs Demandium: Which Handyman Script Should You Buy?', blurb: 'What each base price includes, which apps are add-ons, and how jobs get matched.' },
+          { href: '/how-to-start-a-handyman-marketplace', label: 'How to Start a Handyman Marketplace: A 9-Step Launch Plan', blurb: 'A 9-step launch plan: first city, legal basics, fees, providers and first customers.' },
+          { href: '/how-to-build-an-app-like-taskrabbit', label: 'How to Build an App Like TaskRabbit: Features, Cost and 3 Build Paths', blurb: 'Customer app, Tasker app and admin panel: the MVP features and what each of the three build paths costs.' },
+          { href: '/job-posting-vs-instant-booking-service-marketplace', label: 'Job Posting vs Instant Booking: The One Choice That Makes or Breaks Your Marketplace', blurb: 'How customers get matched with providers, when each model fits, and why most handyman marketplaces end up using both.' },
+          { href: '/urban-company-business-model', label: 'Urban Company Business Model: How It Makes Money, With FY26 Numbers', blurb: 'How each part of the model earns, what the FY26 numbers say, and what a local marketplace can copy.' },
           { href: '/top-on-demand-service-business-ideas', label: 'Top on-demand service business ideas', blurb: 'On-demand service business ideas worth building, and how a ready-made home service marketplace script gets you to launch faster.' },
           { href: '/best-on-demand-service-marketplace-platforms', label: 'Best on-demand service marketplace scripts', blurb: '10 handyman and home service scripts compared by real price, included apps and update date.' },
-          { href: '/prohandy-vs-demandium', label: 'ProHandy vs Demandium', blurb: 'What each base price includes, which apps are add-ons, and how jobs get matched.' },
-          { href: '/how-to-start-a-handyman-marketplace', label: 'How to start a handyman marketplace', blurb: 'A 9-step launch plan: first city, legal basics, fees, providers and first customers.' },
           { href: '/handyman-app-script', label: 'Handyman app script', blurb: 'Everything included in ProHandy, with licence and hosting answers.' },
         ]}
       />
