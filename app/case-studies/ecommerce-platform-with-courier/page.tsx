@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
@@ -192,6 +193,9 @@ export default function EcommerceCourierCaseStudy() {
                 </p>
                 <p>
                   <strong className="text-[#0F1112]">Core product message:</strong> Run your entire eCommerce business — orders, shipping, inventory — from a single platform you own.
+                </p>
+                <p>
+                  Need eCommerce with logistics built in? Our <Link href="/web-app-development-company" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">web app development company</Link> builds custom storefronts, courier integrations and admin tooling like this.
                 </p>
               </div>
             </div>

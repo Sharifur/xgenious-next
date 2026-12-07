@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
@@ -193,6 +194,9 @@ export default function ClassifiedAdsPlatformCaseStudy() {
                 </p>
                 <p>
                   <strong className="text-[#0F1112]">Core product message:</strong> Post, discover, and connect — a local marketplace with the features to grow.
+                </p>
+                <p>
+                  If you are planning a marketplace like this, see how our <Link href="/web-app-development-company" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">web app development company</Link> scopes real-time chat, maps and payments into a fixed-price build.
                 </p>
               </div>
             </div>

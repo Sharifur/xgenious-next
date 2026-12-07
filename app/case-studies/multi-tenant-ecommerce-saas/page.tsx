@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
@@ -193,6 +194,9 @@ export default function MultiTenantEcommerceCaseStudy() {
                 </p>
                 <p>
                   <strong className="text-[#0F1112]">Core product message:</strong> Launch and grow an online store in minutes — no server setup, no development cost.
+                </p>
+                <p>
+                  Planning your own multi-tenant platform? Our <Link href="/custom-saas-development-company" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">custom SaaS development company</Link> builds tenant isolation, custom domains and subscription billing like this from scratch.
                 </p>
               </div>
             </div>

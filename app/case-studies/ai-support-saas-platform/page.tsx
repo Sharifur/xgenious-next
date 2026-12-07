@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
@@ -196,6 +197,9 @@ export default function AISupportSaaSCaseStudy() {
                 <p>
                   The platform owner can monetize client workspaces with Stripe and PayPal subscription billing,
                   set usage limits per plan, and scale to unlimited clients without infrastructure changes.
+                </p>
+                <p>
+                  Building AI support into your own product? Our <Link href="/ai-agent-development-services" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">AI agent development services</Link> cover the chatbot, knowledge base and ticketing layer, and our <Link href="/custom-saas-development-company" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">custom SaaS development</Link> team handles the multi-tenant platform and billing around it.
                 </p>
               </div>
             </div>

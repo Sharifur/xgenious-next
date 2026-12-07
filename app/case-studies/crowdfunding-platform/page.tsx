@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
@@ -193,6 +194,9 @@ export default function CrowdfundingPlatformCaseStudy() {
                 </p>
                 <p>
                   <strong className="text-[#0F1112]">Core product message:</strong> Run your own crowdfunding platform with full control over fees, branding, and campaign policies.
+                </p>
+                <p>
+                  Platforms like this are built by our <Link href="/web-app-development-company" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">web app development</Link> team, from campaign builder and payments through to the admin panel.
                 </p>
               </div>
             </div>

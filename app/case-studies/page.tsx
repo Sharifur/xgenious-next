@@ -174,6 +174,14 @@ export default function CaseStudiesPage() {
               From-scratch builds with published scope, fixed pricing, and a committed delivery
               date — shipped, scaled, and proven in production.
             </p>
+            <p className="text-[15px] sm:text-[16px] leading-[26px] text-[#484848] max-w-[620px]">
+              Each project below maps to a service we offer:{' '}
+              <Link href="/custom-saas-development-company" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">custom SaaS development</Link>,{' '}
+              <Link href="/web-app-development-company" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">web app development</Link>,{' '}
+              <Link href="/mobile-app-development" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">mobile app development</Link>,{' '}
+              <Link href="/ai-agent-development-services" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">AI agent development</Link> and{' '}
+              <Link href="/saas-mvp-development" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">SaaS MVP development</Link>.
+            </p>
           </div>
         </div>
       </section>

@@ -55,6 +55,14 @@ const nextConfig: NextConfig = {
         destination: '/sitemap.xml',
         permanent: true,
       },
+      {
+        // Old WordPress service URL. Without this, the fallback rewrite proxies it
+        // to WordPress, where Rank Math 301s it to /?page_id=24713 (the homepage).
+        // permanent → 308, matching the other service redirects.
+        source: '/services/mobile-app-development',
+        destination: '/mobile-app-development',
+        permanent: true,
+      },
       // Retired industry landing pages. Content lives in the AI Agents by Industry
       // section on /ai-agent-development-services. permanent → 308.
       {

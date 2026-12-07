@@ -22,7 +22,7 @@ const CASES: CaseStudy[] = [
     stats: [
       { value: '100%', label: 'Unmanned Operations' },
       { value: '< 3min', label: 'Avg Booking Time' },
-      { value: '0', label: 'Key Handovers' },
+      { value: 'Zero', label: 'Physical Key Handovers' },
     ],
     tags: ['Flutter', 'Smart Access', 'Beauty & Wellness'],
     href: '/case-studies/beauty-room-booking-app',

@@ -162,7 +162,8 @@ function PulseDot({ active, color }: { active: boolean; color?: string }) {
 }
 
 function AnimatedCounter({ target }: { target: number }) {
-  const [val, setVal] = useState(0);
+  // Start at the target so server HTML shows the mock value, not "0".
+  const [val, setVal] = useState(target);
   useEffect(() => {
     setVal(0);
     const step = Math.ceil(target / 50);
