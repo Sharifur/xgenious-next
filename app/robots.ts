@@ -14,6 +14,8 @@ export default function robots(): MetadataRoute.Robots {
         allow: ['/', '/pricing.md', '/llms.txt', '/_next/static/', '/_next/image'],
         disallow: [
           '/api/',
+          // noindex already, but every ?product=&coupon= combo is a separate URL to fetch.
+          '/checkout',
           '/_next/',
           // Markdown twins of the 172 WordPress posts, e.g. /saas-ecommerce-platform.md.
           // They already answer with `X-Robots-Tag: noindex, follow` and a canonical header
@@ -23,12 +25,12 @@ export default function robots(): MetadataRoute.Robots {
           '/*.md$',
         ],
       },
-      { userAgent: 'GPTBot', allow: '/' },
-      { userAgent: 'PerplexityBot', allow: '/' },
-      { userAgent: 'ClaudeBot', allow: '/' },
-      { userAgent: 'Google-Extended', allow: '/' },
-      { userAgent: 'anthropic-ai', allow: '/' },
-      { userAgent: 'CCBot', allow: '/' },
+      { userAgent: 'GPTBot', allow: '/', disallow: '/checkout' },
+      { userAgent: 'PerplexityBot', allow: '/', disallow: '/checkout' },
+      { userAgent: 'ClaudeBot', allow: '/', disallow: '/checkout' },
+      { userAgent: 'Google-Extended', allow: '/', disallow: '/checkout' },
+      { userAgent: 'anthropic-ai', allow: '/', disallow: '/checkout' },
+      { userAgent: 'CCBot', allow: '/', disallow: '/checkout' },
     ],
     // post-sitemap.xml is Rank Math's (WordPress) sitemap, proxied via vercel.json.
     sitemap: ['https://xgenious.com/sitemap.xml', 'https://xgenious.com/post-sitemap.xml'],
