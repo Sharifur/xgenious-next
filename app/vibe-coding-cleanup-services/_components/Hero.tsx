@@ -1,6 +1,15 @@
 import Button, { ArrowIcon } from '@/components/ui/Button';
 
-const TOOLS = ['Lovable', 'Bolt', 'Cursor', 'Replit', 'v0', 'Base44', 'Claude Code', 'Copilot'];
+const TOOLS = [
+  { name: 'Lovable', logo: '/tool-logos/lovable.svg' },
+  { name: 'Bolt', logo: '/tool-logos/bolt.svg' },
+  { name: 'Cursor', logo: '/tool-logos/cursor.svg' },
+  { name: 'Replit', logo: '/tool-logos/replit.svg' },
+  { name: 'v0', logo: '/tool-logos/v0.svg' },
+  { name: 'Base44', logo: '/tool-logos/base44.png' },
+  { name: 'Claude Code', logo: '/tech-logos/claude.svg' },
+  { name: 'Copilot', logo: '/tool-logos/github-copilot.svg' },
+];
 
 export default function Hero() {
   return (
@@ -41,13 +50,22 @@ export default function Hero() {
         {/* Tools */}
         <div className="flex flex-col items-center gap-3 pt-2">
           <span className="text-[13px] text-[#6b7280]">We clean up apps built with</span>
-          <ul className="flex flex-wrap justify-center gap-2 max-w-[640px]">
+          <ul className="flex flex-wrap justify-center gap-2 sm:gap-3 max-w-[720px]">
             {TOOLS.map((tool) => (
               <li
-                key={tool}
-                className="px-3 py-1.5 rounded-full bg-white border border-[#e5e7ec] text-[13px] font-medium text-[#2f2f2f]"
+                key={tool.name}
+                className="inline-flex items-center gap-2 pl-2 pr-3.5 py-1.5 sm:py-2 rounded-full bg-white border border-[#e5e7ec] text-[13px] sm:text-[14px] font-medium text-[#2f2f2f] shadow-[0_1px_2px_rgba(15,17,18,0.04)]"
               >
-                {tool}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={tool.logo}
+                  alt=""
+                  width={20}
+                  height={20}
+                  decoding="async"
+                  className="w-5 h-5 object-contain flex-shrink-0"
+                />
+                {tool.name}
               </li>
             ))}
           </ul>
