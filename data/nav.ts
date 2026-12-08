@@ -8,6 +8,14 @@ import {
   IconBug,
   IconShoppingCart,
   IconFileInvoice,
+  IconLayoutGrid,
+  IconBrowser,
+  IconDeviceMobile,
+  IconCloudComputing,
+  IconRobot,
+  IconRocket,
+  IconSparkles,
+  IconBriefcase,
 } from '@tabler/icons-react';
 
 export interface DropdownItem {
@@ -21,13 +29,14 @@ export interface DropdownItem {
 }
 
 export const servicesDropdown: DropdownItem[] = [
-  { label: 'All Services', href: '/services', description: 'SaaS, web, mobile, MVP, and AI agent development' },
-  { label: 'Web App Development', href: '/web-app-development-company', description: 'B2B portals, dashboards & enterprise platforms' },
-  { label: 'Mobile App Development', href: '/mobile-app-development', description: 'iOS, Android & cross-platform apps' },
-  { label: 'SaaS Development', href: '/custom-saas-development-company', description: 'End-to-end SaaS products from MVP to scale' },
-  { label: 'AI Agent Development', href: '/ai-agent-development-services', description: 'Custom AI agents & workflow automation' },
-  { label: 'MVP Development', href: '/saas-mvp-development', description: 'Working product in 6–8 weeks, built to scale' },
-  { label: 'Case Studies', href: '/case-studies', description: 'Shipped products and client builds' },
+  { label: 'Web App Development', description: 'B2B portals, dashboards & enterprise platforms', category: 'Web', accent: '#2563eb', icon: IconBrowser, href: '/web-app-development-company' },
+  { label: 'Mobile App Development', description: 'iOS, Android & cross-platform apps', category: 'Mobile', accent: '#059669', icon: IconDeviceMobile, href: '/mobile-app-development' },
+  { label: 'SaaS Development', description: 'End-to-end SaaS products from MVP to scale', category: 'SaaS', accent: '#7c3aed', icon: IconCloudComputing, href: '/custom-saas-development-company' },
+  { label: 'AI Agent Development', description: 'Custom AI agents & workflow automation', category: 'AI', accent: '#0891b2', icon: IconRobot, href: '/ai-agent-development-services' },
+  { label: 'MVP Development', description: 'Working product in 6–8 weeks, built to scale', category: 'MVP', accent: '#d97706', icon: IconRocket, href: '/saas-mvp-development' },
+  { label: 'Vibe Coding Cleanup', description: 'Audit & fix apps built with Lovable or Bolt', category: 'New', accent: '#ec7161', icon: IconSparkles, href: '/vibe-coding-cleanup-services' },
+  { label: 'Case Studies', description: 'Shipped products and client builds', category: 'Proof', accent: '#475569', icon: IconBriefcase, href: '/case-studies' },
+  { label: 'All Services', description: 'SaaS, web, mobile, MVP, AI and cleanup', category: 'Overview', accent: '#0F1112', icon: IconLayoutGrid, href: '/services' },
 ];
 
 export const productsDropdown: DropdownItem[] = [

@@ -250,7 +250,7 @@ export default function Navbar() {
 
   const isCheckout = pathname?.startsWith('/checkout');
   const isDark = !forceWhite && DARK_PAGES.some((p) => pathname?.startsWith(p));
-  const isServicesActive = pathname?.startsWith('/services');
+  const isServicesActive = servicesDropdown.some((s) => pathname === s.href || pathname?.startsWith(`${s.href}/`));
 
   const noSticky =
     pathname === '/login' ||
@@ -326,7 +326,17 @@ export default function Navbar() {
           </Link>
 
           <nav className="hidden lg:flex items-center gap-7">
-            <Dropdown label="Services" items={servicesDropdown} active={isServicesActive} dark={isDark} />
+            <MegaMenu
+              label="Services"
+              items={servicesDropdown}
+              dark={isDark}
+              active={isServicesActive}
+              kicker="Our Services"
+              subtitle="Fixed scope, fixed price, committed dates"
+              footerText="Not sure which service fits?"
+              footerCtaLabel="Book a free call"
+              footerCtaHref="/book-a-call"
+            />
             <MegaMenu
               label="Product"
               items={productsDropdown}

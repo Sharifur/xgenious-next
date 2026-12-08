@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/custom-saas-development-company`, lastModified: '2026-05-17', priority: 0.9, changeFrequency: 'monthly' as const },
     { url: `${BASE_URL}/ai-agent-development-services`, lastModified: '2026-05-17', priority: 0.9, changeFrequency: 'monthly' as const },
     { url: `${BASE_URL}/saas-mvp-development`, lastModified: '2026-05-20', priority: 0.9, changeFrequency: 'monthly' as const },
+    { url: `${BASE_URL}/vibe-coding-cleanup-services`, lastModified: '2026-12-09', priority: 0.9, changeFrequency: 'monthly' as const },
     { url: `${BASE_URL}/case-studies`, lastModified: '2026-05-20', priority: 0.8, changeFrequency: 'monthly' as const },
     { url: `${BASE_URL}/case-studies/ai-support-saas-platform`, lastModified: '2026-05-20', priority: 0.7, changeFrequency: 'monthly' as const },
     { url: `${BASE_URL}/case-studies/beauty-room-booking-app`, lastModified: '2026-05-20', priority: 0.7, changeFrequency: 'monthly' as const },

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import SectionBadge from '@/components/ui/SectionBadge';
 
-export type RegionalService = 'ai' | 'saas' | 'mvp' | 'webapp' | 'mobile';
+export type RegionalService = 'ai' | 'saas' | 'mvp' | 'webapp' | 'mobile' | 'cleanup';
 
 type Props = {
   /** Which service page the block is on; picks page-specific copy so pages do not share identical text. */
@@ -69,6 +69,16 @@ const COPY: Record<RegionalService, Copy> = {
       'Mobile apps collect personal data and need clear consent and privacy details for store review. A GDPR Data Processing Agreement ships with every engagement, and backend data can be hosted in EU regions (Frankfurt or Dublin).',
     quotes:
       'Mobile app quotes can be issued in USD, GBP or EUR, and we can sign contracts through our UK Ltd, US Delaware C-Corp or UAE DMCC entities.',
+  },
+  cleanup: {
+    intro:
+      'Most of the founders who send us AI-built apps are in the USA, the UK and the EU, with others in Latin America (including Brazil and Portugal) and the Middle East. Audit scope and price are confirmed in writing before you pay.',
+    hours:
+      'Audit walkthrough calls are booked in hours that fit your day, and every finding is written up in the report, so nothing depends on being online at the same time.',
+    gdpr:
+      'An audit means reading code and database settings that may touch user data. We sign an NDA and a GDPR Data Processing Agreement on request, and remove all access when the engagement ends.',
+    quotes:
+      'Audit and cleanup quotes are available in USD, GBP or EUR, and contracts can be signed through our UK Ltd, US Delaware C-Corp or UAE DMCC entities.',
   },
 };
 

@@ -60,6 +60,14 @@ const SERVICES: Card[] = [
     href: '/ai-agent-development-services',
     cta: 'Explore AI Agent Development',
   },
+  {
+    title: 'Vibe Coding Cleanup',
+    description:
+      'Fixed-price audits and cleanup for apps built with Lovable, Bolt, Cursor and Replit — security, functionality, UI/UX and responsive checks, then fixes that make your AI-built app launch-ready.',
+    tags: ['Code Audit', 'Security', 'AI-Built Apps'],
+    href: '/vibe-coding-cleanup-services',
+    cta: 'Explore Vibe Coding Cleanup',
+  },
 ];
 
 const CASE_STUDIES: Card[] = [
