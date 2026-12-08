@@ -4,7 +4,7 @@ import { withSentryConfig } from "@sentry/nextjs";
 const WP_ORIGIN = 'http://origin.xgenious.com';
 
 const nextConfig: NextConfig = {
-  allowedDevOrigins: ['192.168.0.102'],
+  allowedDevOrigins: ['192.168.0.102', 'xgenious.test'],
   experimental: {
     // Tree-shake these packages to only the specific exports that are imported
     optimizePackageImports: ['@tabler/icons-react', 'framer-motion'],

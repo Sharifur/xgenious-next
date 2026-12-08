@@ -27,6 +27,7 @@ export const servicesDropdown: DropdownItem[] = [
   { label: 'SaaS Development', href: '/custom-saas-development-company', description: 'End-to-end SaaS products from MVP to scale' },
   { label: 'AI Agent Development', href: '/ai-agent-development-services', description: 'Custom AI agents & workflow automation' },
   { label: 'MVP Development', href: '/saas-mvp-development', description: 'Working product in 6–8 weeks, built to scale' },
+  { label: 'Vibe Coding Cleanup', href: '/vibe-coding-cleanup-services', description: 'Audit and fix apps built with Lovable, Bolt & Cursor' },
   { label: 'Case Studies', href: '/case-studies', description: 'Shipped products and client builds' },
 ];
 
