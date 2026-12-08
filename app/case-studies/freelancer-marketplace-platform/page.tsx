@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
@@ -191,6 +192,9 @@ export default function FreelancerMarketplaceCaseStudy() {
                 </p>
                 <p>
                   <strong className="text-[#0F1112]">Core product message:</strong> A complete freelance marketplace with the trust infrastructure of Upwork — without the 20% platform fee.
+                </p>
+                <p>
+                  Launching a marketplace on a fixed budget? Our <Link href="/saas-mvp-development" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">SaaS MVP development</Link> service is built for exactly this kind of launch, and our <Link href="/mobile-app-development" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">mobile app development</Link> team ships the iOS and Android apps alongside the web platform.
                 </p>
               </div>
             </div>

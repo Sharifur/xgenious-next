@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
@@ -191,6 +192,9 @@ export default function CarServiceMarketplaceCaseStudy() {
                 </p>
                 <p>
                   <strong className="text-[#0F1112]">Core product message:</strong> Get your car serviced by a qualified mechanic — booked in minutes, tracked in real time.
+                </p>
+                <p>
+                  The project combined our <Link href="/mobile-app-development" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">mobile app development</Link> and <Link href="/web-app-development-company" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">web app development</Link> services: a native Android app on top of a Laravel backend and admin panel.
                 </p>
               </div>
             </div>

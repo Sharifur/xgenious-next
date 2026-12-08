@@ -12,11 +12,14 @@ interface StatCounterProps {
 export default function StatCounter({ value, suffix, label, numberClass = 'text-white' }: StatCounterProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [inView, setInView] = useState(false);
-  const [count, setCount] = useState(0);
+  // Server HTML and no-JS crawlers get the real value, not a "0" placeholder.
+  // After hydration the number resets to 0 and counts up when scrolled into view.
+  const [count, setCount] = useState(value);
 
   useEffect(() => {
     const el = ref.current;
-    if (!el) return;
+    if (!el || typeof IntersectionObserver === 'undefined') return;
+    setCount(0);
     const io = new IntersectionObserver(([entry]) => {
       if (entry.isIntersecting) { setInView(true); io.disconnect(); }
     }, { rootMargin: '-80px' });
