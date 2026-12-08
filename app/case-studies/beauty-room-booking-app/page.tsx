@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
@@ -41,7 +42,7 @@ const STATS = [
   { value: '100%', label: 'Unmanned Operations' },
   { value: '< 3min', label: 'Avg Booking Time' },
   { value: 'Flutter', label: 'Cross-Platform' },
-  { value: '0', label: 'Physical Key Handovers' },
+  { value: 'Zero', label: 'Physical Key Handovers' },
 ];
 
 const TECH = [
@@ -192,6 +193,9 @@ export default function BeautyRoomBookingCaseStudy() {
                 </p>
                 <p>
                   <strong className="text-[#0F1112]">Core product message:</strong> Flexible access to premium wellness spaces without long-term commitments.
+                </p>
+                <p>
+                  This build is a good example of our <Link href="/mobile-app-development" className="text-[#ec7161] font-medium underline underline-offset-2 hover:text-[#d85f50]">mobile app development</Link> work: one Flutter codebase for iOS and Android, with Stripe payments and smart lock access built into the app.
                 </p>
               </div>
             </div>

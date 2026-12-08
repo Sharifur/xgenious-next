@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import SectionBadge from '@/components/ui/SectionBadge';
 
@@ -27,26 +27,6 @@ const features = [
   },
 ];
 
-
-function Counter({ target }: { target: number }) {
-  const ref = useRef(null);
-  const inView = useInView(ref, { once: true });
-  const [count, setCount] = useState(0);
-
-  useEffect(() => {
-    if (!inView) return;
-    let start = 0;
-    const step = Math.ceil(target / (2000 / 16));
-    const timer = setInterval(() => {
-      start += step;
-      if (start >= target) { setCount(target); clearInterval(timer); }
-      else setCount(start);
-    }, 16);
-    return () => clearInterval(timer);
-  }, [inView, target]);
-
-  return <span ref={ref}>{count}+</span>;
-}
 
 const slideUp = {
   hidden: { y: 80, opacity: 0 },
@@ -135,14 +115,14 @@ export default function WhyChooseUs() {
           {/* Middle card — blue-purple, shorter */}
           <div className="relative rounded-[12px] bg-[#cfd1ff] w-full lg:w-[424px] h-auto lg:h-[457px] flex flex-col lg:block">
             <p className="self-start lg:absolute font-semibold text-[#0f1112] text-[40px] leading-[48px] lg:text-[72px] lg:leading-[80px] px-6 pt-6 lg:px-0 lg:pt-0 lg:right-6 lg:top-8">
-              <Counter target={50} />
+              13,000+
             </p>
             <div className="flex flex-col gap-[14px] px-6 pb-6 pt-4 lg:absolute lg:p-0 lg:left-6 lg:top-[291px] lg:w-[373px]">
               <p className="font-semibold text-[#181818] text-[24px] leading-8">
-                Apps Successfully Delivered
+                Businesses Served
               </p>
               <p className="font-normal text-[#2f2f2f] text-[14px] leading-[22px] lg:text-[16px] lg:leading-6">
-                Apps successfully delivered — for ambitious founders and growing mid-market teams around the world.
+                Businesses across 100+ countries run on software our team has built and maintains — the same engineers who will build your app.
               </p>
             </div>
           </div>

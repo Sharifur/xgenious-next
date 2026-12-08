@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
+import { headers } from 'next/headers';
 import { notFound } from 'next/navigation';
+import { isBotUserAgent } from '@/lib/bot';
 import { getCheckoutProduct } from '@/lib/checkout-products';
 import CheckoutClient from './_components/CheckoutClient';
 
@@ -20,5 +22,8 @@ export default async function CheckoutPage({
 
   if (!checkoutProduct) notFound();
 
-  return <CheckoutClient product={checkoutProduct} initialCoupon={initialCoupon} />;
+  // Crawlers that ignore robots.txt still render the page, but never load FastSpring.
+  const isBot = isBotUserAgent((await headers()).get('user-agent'));
+
+  return <CheckoutClient product={checkoutProduct} initialCoupon={initialCoupon} isBot={isBot} />;
 }

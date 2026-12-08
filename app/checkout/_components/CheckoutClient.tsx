@@ -184,7 +184,7 @@ function FastSpringMark() {
   );
 }
 
-export default function CheckoutClient({ product, initialCoupon }: { product: CheckoutProduct; initialCoupon?: string }) {
+export default function CheckoutClient({ product, initialCoupon, isBot = false }: { product: CheckoutProduct; initialCoupon?: string; isBot?: boolean }) {
   const [selectedAddons, setSelectedAddons] = useState<Set<string>>(new Set());
   const [expandedAddon, setExpandedAddon] = useState<string | null>(null);
   const [fsReady, setFsReady] = useState(false);
@@ -409,7 +409,8 @@ export default function CheckoutClient({ product, initialCoupon }: { product: Ch
         }
         .checkout-coupon-nudge { animation: checkout-coupon-pulse 1.8s ease-in-out infinite; }
       `}</style>
-      <Script
+      {/* Crawlers get the page but not FastSpring: it rejects their origin (403 invalid-origin). */}
+      {!isBot && <Script
         id="fsc-api"
         src={FASTSPRING_SCRIPT}
         data-storefront={FASTSPRING_STORE}
@@ -428,7 +429,7 @@ export default function CheckoutClient({ product, initialCoupon }: { product: Ch
             apiEndpoint: FASTSPRING_SCRIPT,
           })
         }
-      />
+      />}
 
       {FASTSPRING_TEST_MODE && (
         <div className="bg-[#fef3c7] border-b border-[#fcd34d] py-2 px-4 text-center">
