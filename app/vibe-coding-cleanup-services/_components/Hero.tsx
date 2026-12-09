@@ -1,4 +1,5 @@
 import Button, { ArrowIcon } from '@/components/ui/Button';
+import HeroAuditPreview from './HeroAuditPreview';
 
 const TOOLS = [
   { name: 'Lovable', logo: '/tool-logos/lovable.svg' },
@@ -70,6 +71,9 @@ export default function Hero() {
             ))}
           </ul>
         </div>
+
+        {/* Animated audit report */}
+        <HeroAuditPreview />
       </div>
     </section>
   );
