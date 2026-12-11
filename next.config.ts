@@ -5,6 +5,13 @@ const WP_ORIGIN = 'http://origin.xgenious.com';
 
 const nextConfig: NextConfig = {
   allowedDevOrigins: ['192.168.0.102', 'xgenious.test'],
+  // trailingSlash stays false (the default): canonical URLs have no slash.
+  // Next otherwise inserts `/:path+/` → `/:path+` at the front of redirects(),
+  // which 308s `/saas-pre-launch-checklist/` to the slashless old slug before
+  // the rule below can send it to `/saas-launch-checklist` (an extra hop).
+  // Skipping that insert lets this list own the order. The same slash strip
+  // is appended at the end, after every specific redirect.
+  skipTrailingSlashRedirect: true,
   experimental: {
     // Tree-shake these packages to only the specific exports that are imported
     optimizePackageImports: ['@tabler/icons-react', 'framer-motion'],
@@ -63,6 +70,23 @@ const nextConfig: NextConfig = {
         destination: '/mobile-app-development',
         permanent: true,
       },
+      {
+        // Old blog slug. Rank Math 301s the slashless URL to
+        // /saas-launch-checklist/, and the slashless canonical then needs
+        // another 308. Both forms go straight to the canonical URL.
+        // The slashless source also matches one trailing slash (Next adds
+        // `(?:/)?` to redirect regexes). The explicit slash source still
+        // matches that form if it is checked on its own, and it sits ahead
+        // of the generic slash strip at the end of this list.
+        source: '/saas-pre-launch-checklist',
+        destination: '/saas-launch-checklist',
+        permanent: true,
+      },
+      {
+        source: '/saas-pre-launch-checklist/',
+        destination: '/saas-launch-checklist',
+        permanent: true,
+      },
       // Retired industry landing pages. Content lives in the AI Agents by Industry
       // section on /ai-agent-development-services. permanent → 308.
       {
@@ -103,6 +127,14 @@ const nextConfig: NextConfig = {
       {
         source: '/ai-agents-for-saas',
         destination: '/ai-agent-development-services#industry-saas',
+        permanent: true,
+      },
+      {
+        // Replaces the automatic trailing-slash redirect disabled above.
+        // Source requires the slash, so slashless URLs do not match and
+        // this cannot redirect a URL to itself. Must stay last.
+        source: '/:path+/',
+        destination: '/:path+',
         permanent: true,
       },
     ];
