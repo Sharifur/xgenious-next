@@ -1,4 +1,4 @@
-import { CODECANYON_REVIEWS } from './constants';
+import { AGGREGATE_RATING, CODECANYON_REVIEWS } from './constants';
 
 function Stars({ count }: { count: number }) {
   return (
@@ -23,6 +23,9 @@ export default function Reviews() {
           </h2>
           <p className="text-[#484848] text-[15px] sm:text-[17px] leading-7">
             Reviews from CodeCanyon buyers.
+          </p>
+          <p className="mt-3 text-[15px] sm:text-[17px] font-medium text-[#0F1112]">
+            Rated {AGGREGATE_RATING.ratingValue} out of {AGGREGATE_RATING.bestRating} from {AGGREGATE_RATING.reviewCount} reviews.
           </p>
         </div>
 
