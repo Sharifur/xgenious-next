@@ -1,4 +1,4 @@
-import { FAQS, CODECANYON_REVIEWS, PURCHASE_URL, CANONICAL, BASE_URL, REGULAR_PRICE } from './constants';
+import { FAQS, CODECANYON_REVIEWS, AGGREGATE_RATING, PURCHASE_URL, CANONICAL, BASE_URL, REGULAR_PRICE } from './constants';
 
 export default function JsonLd() {
   const softwareApp = {
@@ -27,6 +27,13 @@ export default function JsonLd() {
       'Point of Sale (POS) plugin for physical stores',
     ],
     author: { '@type': 'Organization', name: 'Xgenious', url: BASE_URL },
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: AGGREGATE_RATING.ratingValue,
+      reviewCount: AGGREGATE_RATING.reviewCount,
+      bestRating: AGGREGATE_RATING.bestRating,
+      worstRating: AGGREGATE_RATING.worstRating,
+    },
     review: CODECANYON_REVIEWS.slice(0, 5).map(r => ({
       '@type': 'Review',
       author: { '@type': 'Person', name: r.name },

@@ -189,6 +189,25 @@ export const CODECANYON_REVIEWS = [
   },
 ];
 
+function aggregateFromReviews(reviews: readonly { rating: number }[]) {
+  const reviewCount = reviews.length;
+  const sum = reviews.reduce((total, review) => total + review.rating, 0);
+  if (reviewCount === 0 || !Number.isFinite(sum) || sum <= 0) {
+    throw new Error('Refusing to emit an aggregateRating from empty or non-positive reviews');
+  }
+  const average = sum / reviewCount;
+  return {
+    ratingValue: average.toFixed(2).replace(/\.?0+$/, ''),
+    reviewCount: String(reviewCount),
+    bestRating: '5',
+    worstRating: '1',
+  };
+}
+
+// No separate CodeCanyon total is stored for Nazmart. This is the exact
+// average and count of CODECANYON_REVIEWS, which is the list rendered on the page.
+export const AGGREGATE_RATING = aggregateFromReviews(CODECANYON_REVIEWS);
+
 export const FAQS = [
   {
     question: 'What is a multi-tenancy eCommerce platform?',
