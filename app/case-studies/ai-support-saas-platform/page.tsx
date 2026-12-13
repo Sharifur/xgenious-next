@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
+import CaseStudyFacts, { caseStudyLinkClass } from '@/components/sections/CaseStudyFacts';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/case-studies/ai-support-saas-platform' },
@@ -163,6 +164,20 @@ export default function AISupportSaaSCaseStudy() {
         </div>
       </section>
 
+      <CaseStudyFacts
+        industry="Customer Support SaaS"
+        outcome="Semantic AI handles 40–60% of incoming support volume without an agent. The client launched a self-hosted SaaS they own, with no per-seat vendor fees."
+        service={
+          <>
+            The chatbot, knowledge base and ticketing layer are covered by our{' '}
+            <Link href="/ai-agent-development-services" className={caseStudyLinkClass}>AI agent development services</Link>
+            , and the multi-tenant platform and billing by our{' '}
+            <Link href="/custom-saas-development-company" className={caseStudyLinkClass}>custom SaaS development</Link>{' '}
+            team.
+          </>
+        }
+      />
+
       {/* ── Stats ────────────────────────────────────────────────────────── */}
       <section className="py-12 sm:py-16 bg-white border-b border-[#f0f0f0]">
         <div className="container-page px-4 sm:px-6 lg:px-0">
@@ -207,6 +222,7 @@ export default function AISupportSaaSCaseStudy() {
             {/* Project meta */}
             <div className="rounded-2xl border border-[#e5e7ec] divide-y divide-[#f0f0f0] overflow-hidden">
               {[
+                { label: 'Industry', value: 'Customer Support SaaS' },
                 { label: 'Category', value: 'SaaS Platform' },
                 { label: 'Backend', value: 'Laravel 12 / PHP 8.4+' },
                 { label: 'Database', value: 'PostgreSQL 14+' },

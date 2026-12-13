@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
+import CaseStudyFacts, { caseStudyLinkClass } from '@/components/sections/CaseStudyFacts';
 import NazmartShowcase from '@/components/shared/NazmartShowcase';
 
 const FAQS = [
@@ -158,6 +159,18 @@ export default function MultiTenantEcommerceCaseStudy() {
           </div>
         </div>
       </section>
+
+      <CaseStudyFacts
+        industry="eCommerce / SaaS"
+        outcome="50+ merchant stores run in production at 99.9% uptime, with 3× revenue growth for merchants."
+        service={
+          <>
+            Tenant isolation, custom domains and subscription billing like this are what our{' '}
+            <Link href="/custom-saas-development-company" className={caseStudyLinkClass}>custom SaaS development company</Link>{' '}
+            builds from scratch.
+          </>
+        }
+      />
 
       {/* ── Stats ────────────────────────────────────────────────────────── */}
       <section className="py-12 sm:py-16 bg-white border-b border-[#f0f0f0]">

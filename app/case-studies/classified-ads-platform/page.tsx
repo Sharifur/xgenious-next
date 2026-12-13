@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
+import CaseStudyFacts, { caseStudyLinkClass } from '@/components/sections/CaseStudyFacts';
 
 const FAQS = [
   {
@@ -158,6 +159,17 @@ export default function ClassifiedAdsPlatformCaseStudy() {
           </div>
         </div>
       </section>
+
+      <CaseStudyFacts
+        industry="Classified Ads / Local Commerce"
+        outcome="More than 2,000 brands and individual sellers onboarded. Membership upgrades and ad-zone revenue run in parallel."
+        service={
+          <>
+            Real-time chat, maps and payments like these are scoped by our{' '}
+            <Link href="/web-app-development-company" className={caseStudyLinkClass}>web app development company</Link>.
+          </>
+        }
+      />
 
       {/* ── Stats ────────────────────────────────────────────────────────── */}
       <section className="py-12 sm:py-16 bg-white border-b border-[#f0f0f0]">
