@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
+import CaseStudyFacts, { caseStudyLinkClass } from '@/components/sections/CaseStudyFacts';
 
 const FAQS = [
   {
@@ -158,6 +159,21 @@ export default function FreelancerMarketplaceCaseStudy() {
           </div>
         </div>
       </section>
+
+      <CaseStudyFacts
+        industry="Freelance Marketplace"
+        timeline="8 weeks"
+        outcome="Launched on schedule after 8 weeks, with 500+ active freelancers and a 98% client satisfaction score."
+        service={
+          <>
+            A fixed-scope marketplace launch like this is what our{' '}
+            <Link href="/saas-mvp-development" className={caseStudyLinkClass}>SaaS MVP development</Link>{' '}
+            service is built for, with{' '}
+            <Link href="/mobile-app-development" className={caseStudyLinkClass}>mobile app development</Link>{' '}
+            for the iOS and Android apps.
+          </>
+        }
+      />
 
       {/* ── Stats ────────────────────────────────────────────────────────── */}
       <section className="py-12 sm:py-16 bg-white border-b border-[#f0f0f0]">

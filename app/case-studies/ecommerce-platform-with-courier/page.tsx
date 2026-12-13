@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
+import CaseStudyFacts, { caseStudyLinkClass } from '@/components/sections/CaseStudyFacts';
 
 const FAQS = [
   {
@@ -157,6 +158,17 @@ export default function EcommerceCourierCaseStudy() {
           </div>
         </div>
       </section>
+
+      <CaseStudyFacts
+        industry="eCommerce"
+        outcome="Checkout, courier labels and fraud screening run from one admin, with no external logistics tools. Multi-currency checkout increased conversion for international buyers."
+        service={
+          <>
+            Custom storefronts, courier integrations and admin tooling like this are built by our{' '}
+            <Link href="/web-app-development-company" className={caseStudyLinkClass}>web app development company</Link>.
+          </>
+        }
+      />
 
       {/* ── Stats ────────────────────────────────────────────────────────── */}
       <section className="py-12 sm:py-16 bg-white border-b border-[#f0f0f0]">

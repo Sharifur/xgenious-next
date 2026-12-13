@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
+import CaseStudyFacts, { caseStudyLinkClass } from '@/components/sections/CaseStudyFacts';
 
 const FAQS = [
   {
@@ -158,6 +159,18 @@ export default function CrowdfundingPlatformCaseStudy() {
           </div>
         </div>
       </section>
+
+      <CaseStudyFacts
+        industry="Crowdfunding / Nonprofits"
+        outcome="Creators launch campaign pages in under an hour. Platform fees collect automatically on every successful campaign."
+        service={
+          <>
+            The campaign builder, payments and admin panel are the kind of product our{' '}
+            <Link href="/web-app-development-company" className={caseStudyLinkClass}>web app development</Link>{' '}
+            team builds.
+          </>
+        }
+      />
 
       {/* ── Stats ────────────────────────────────────────────────────────── */}
       <section className="py-12 sm:py-16 bg-white border-b border-[#f0f0f0]">
