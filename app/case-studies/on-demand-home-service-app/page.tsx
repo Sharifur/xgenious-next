@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
+import CaseStudyFacts, { caseStudyLinkClass } from '@/components/sections/CaseStudyFacts';
 
 const FAQS = [
   {
@@ -157,6 +158,19 @@ export default function HomeServiceMarketplaceCaseStudy() {
           </div>
         </div>
       </section>
+
+      <CaseStudyFacts
+        industry="Home Services"
+        outcome="The web portal and both mobile apps launched together. The multi-service cart increased average order value from day one."
+        service={
+          <>
+            The Flutter customer and provider apps are{' '}
+            <Link href="/mobile-app-development" className={caseStudyLinkClass}>mobile app development</Link>
+            , and the Laravel backend and admin panel are{' '}
+            <Link href="/web-app-development-company" className={caseStudyLinkClass}>web app development</Link>.
+          </>
+        }
+      />
 
       {/* ── Stats ────────────────────────────────────────────────────────── */}
       <section className="py-12 sm:py-16 bg-white border-b border-[#f0f0f0]">

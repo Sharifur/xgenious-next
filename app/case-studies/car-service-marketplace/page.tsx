@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
+import CaseStudyFacts, { caseStudyLinkClass } from '@/components/sections/CaseStudyFacts';
 
 const FAQS = [
   {
@@ -157,6 +158,19 @@ export default function CarServiceMarketplaceCaseStudy() {
           </div>
         </div>
       </section>
+
+      <CaseStudyFacts
+        industry="Automotive Services"
+        outcome="Launched on Google Play alongside the web portal. Car owners book compatible mechanics from their phone, with live order tracking."
+        service={
+          <>
+            The native Android app is{' '}
+            <Link href="/mobile-app-development" className={caseStudyLinkClass}>mobile app development</Link>
+            , and the Laravel backend and admin panel are{' '}
+            <Link href="/web-app-development-company" className={caseStudyLinkClass}>web app development</Link>.
+          </>
+        }
+      />
 
       {/* ── Stats ────────────────────────────────────────────────────────── */}
       <section className="py-12 sm:py-16 bg-white border-b border-[#f0f0f0]">

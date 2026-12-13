@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Button, { ArrowIcon } from '@/components/ui/Button';
 import FAQ from '@/components/sections/FAQ';
 import BookingCTA from '@/components/sections/BookingCTA';
+import CaseStudyFacts, { caseStudyLinkClass } from '@/components/sections/CaseStudyFacts';
 
 const FAQS = [
   {
@@ -159,6 +160,18 @@ export default function BeautyRoomBookingCaseStudy() {
           </div>
         </div>
       </section>
+
+      <CaseStudyFacts
+        industry="Beauty & Wellness"
+        outcome="Zero physical key handovers. Average booking time is under 3 minutes, and venue operators run locations without on-site staff."
+        service={
+          <>
+            One Flutter codebase for iOS and Android, with Stripe payments and smart-lock access, is the kind of build our{' '}
+            <Link href="/mobile-app-development" className={caseStudyLinkClass}>mobile app development</Link>{' '}
+            team ships.
+          </>
+        }
+      />
 
       {/* ── Stats ────────────────────────────────────────────────────────── */}
       <section className="py-12 sm:py-16 bg-white border-b border-[#f0f0f0]">
