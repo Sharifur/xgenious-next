@@ -1,5 +1,6 @@
 import type { NextConfig } from "next";
 import { withSentryConfig } from "@sentry/nextjs";
+import { goneSources, legacyRedirects } from "./lib/seo-legacy-urls";
 
 const WP_ORIGIN = 'http://origin.xgenious.com';
 
@@ -129,6 +130,8 @@ const nextConfig: NextConfig = {
         destination: '/ai-agent-development-services#industry-saas',
         permanent: true,
       },
+      // Legacy URLs from the Search Console Not found (404) report.
+      ...legacyRedirects,
       {
         // Replaces the automatic trailing-slash redirect disabled above.
         // Source requires the slash, so slashless URLs do not match and
@@ -158,6 +161,8 @@ const nextConfig: NextConfig = {
         { source: '/local-sitemap.xml', destination: '/api/seo-gone' },
         { source: '/news-sitemap.xml', destination: '/api/seo-gone' },
         { source: '/video-sitemap.xml', destination: '/api/seo-gone' },
+        // Dead legacy URLs from the Search Console Not found (404) report.
+        ...goneSources.map((source) => ({ source, destination: '/api/seo-gone' })),
       ],
       fallback: [
         {
