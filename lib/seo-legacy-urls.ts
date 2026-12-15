@@ -96,4 +96,7 @@ export const goneSources: string[] = [
   '/megamenu/documentation-megamenu',
   '/megamenu/product-archive-featured-product',
   '/megamenu/support-ticketing',
+  // Junk paths from the report: a bare ampersand and WordPress uploads paths.
+  '/&',
+  '/wp-content/:path*',
 ];
