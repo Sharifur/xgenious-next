@@ -164,15 +164,6 @@ const nextConfig: NextConfig = {
         // Dead legacy URLs from the Search Console Not found (404) report.
         ...goneSources.map((source) => ({ source, destination: '/api/seo-gone' })),
       ],
-      afterFiles: [
-        {
-          // Build files from older deploys. afterFiles runs after static files,
-          // so every file in the current build is still served as usual; only
-          // hashes that no longer exist answer 410 instead of 404.
-          source: '/_next/static/:path*',
-          destination: '/api/seo-gone',
-        },
-      ],
       fallback: [
         {
           // Unknown single-segment slugs are WordPress posts. Checked after
