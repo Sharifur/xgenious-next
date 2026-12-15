@@ -636,10 +636,16 @@ export default function FreeAccountingSoftwarePage() {
             </div>
             <div className="rounded-2xl border border-[#E5E7EC] bg-[#0f172a] p-6 overflow-x-auto">
               <p className="text-[12px] text-[#94a3b8] mb-3">Create a customer</p>
-              <pre className="text-[12px] leading-6 text-[#e2e8f0]"><code>{`curl -H "Authorization: Bearer gb_..." \\
+              {/* The sample email is wrapped in email_off markers so Cloudflare's Email Obfuscation
+                  doesn't turn it into a /cdn-cgi/l/email-protection link (a 404 for crawlers). */}
+              <pre className="text-[12px] leading-6 text-[#e2e8f0]"><code
+                dangerouslySetInnerHTML={{
+                  __html: `curl -H "Authorization: Bearer gb_..." \\
   -H "Content-Type: application/json" \\
-  -d '{"name":"Acme Corp","email":"acme@example.com"}' \\
-  https://your-app.com/api/v1/customers`}</code></pre>
+  -d '{"name":"Acme Corp","email":"<!--email_off-->acme@example.com<!--/email_off-->"}' \\
+  https://your-app.com/api/v1/customers`,
+                }}
+              /></pre>
               <p className="text-[12px] text-[#94a3b8] mt-4 mb-3">Create an invoice</p>
               <pre className="text-[12px] leading-6 text-[#e2e8f0]"><code>{`curl -H "Authorization: Bearer gb_..." \\
   -H "Content-Type: application/json" -d '{
