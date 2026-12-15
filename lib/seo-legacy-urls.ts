@@ -96,9 +96,9 @@ export const goneSources: string[] = [
   '/megamenu/documentation-megamenu',
   '/megamenu/product-archive-featured-product',
   '/megamenu/support-ticketing',
-  // Junk paths from the report: a bare ampersand and WordPress uploads paths.
+  // Junk path from the report: a bare ampersand. Do not add /wp-content here:
+  // the blog's theme CSS and images are served from /wp-content via vercel.json.
   '/&',
-  '/wp-content/:path*',
   // Build files from older deploys listed in the report. Vercel answers 404 for a
   // missing /_next/static file before any afterFiles rewrite, so they are listed
   // one by one. Remove them once Search Console has validated the fix.
