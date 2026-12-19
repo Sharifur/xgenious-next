@@ -107,6 +107,7 @@ function Dropdown({
 
 function MegaMenu({
   label,
+  href,
   items,
   dark,
   active,
@@ -117,6 +118,7 @@ function MegaMenu({
   footerCtaHref,
 }: {
   label: string;
+  href?: string;
   items: DropdownItem[];
   dark?: boolean;
   active?: boolean;
@@ -137,25 +139,40 @@ function MegaMenu({
   }
   useEffect(() => () => { if (closeTimer.current) clearTimeout(closeTimer.current); }, []);
 
+  const triggerClass = `flex items-center gap-1.5 text-[14px] font-medium leading-5 transition-colors py-1 cursor-pointer ${
+    active
+      ? 'text-[#F26B4E]'
+      : dark
+      ? 'text-[#EBECEE] hover:text-white'
+      : 'text-[#1a1a2e] hover:text-[#000]'
+  }`;
+
   return (
     <div
       className="relative"
       onMouseEnter={() => { cancelClose(); setOpen(true); }}
       onMouseLeave={scheduleClose}
     >
-      <button
-        className={`flex items-center gap-1.5 text-[14px] font-medium leading-5 transition-colors py-1 cursor-pointer ${
-          active
-            ? 'text-[#F26B4E]'
-            : dark
-            ? 'text-[#EBECEE] hover:text-white'
-            : 'text-[#1a1a2e] hover:text-[#000]'
-        }`}
-        onClick={() => setOpen((v) => !v)}
-      >
-        {label}
-        <Chevron open={open} />
-      </button>
+      {href ? (
+        <Link
+          href={href}
+          className={triggerClass}
+          aria-expanded={open}
+          aria-haspopup="true"
+        >
+          {label}
+          <Chevron open={open} />
+        </Link>
+      ) : (
+        <button
+          className={triggerClass}
+          onClick={() => setOpen((v) => !v)}
+          aria-expanded={open}
+        >
+          {label}
+          <Chevron open={open} />
+        </button>
+      )}
 
       {open && (
         <div className="absolute top-[calc(100%+12px)] left-0 -ml-8 w-[680px] max-w-[calc(100vw-2rem)] bg-white border border-[#E5E7EC] rounded-2xl shadow-[0_24px_60px_rgba(15,17,18,0.16)] p-3 z-50">
@@ -328,6 +345,7 @@ export default function Navbar() {
           <nav className="hidden lg:flex items-center gap-7">
             <MegaMenu
               label="Services"
+              href="/services"
               items={servicesDropdown}
               dark={isDark}
               active={isServicesActive}
