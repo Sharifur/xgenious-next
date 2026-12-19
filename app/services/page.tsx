@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/services' },
   title: { absolute: 'Services — Custom SaaS, Web App, Mobile App & AI Agent Development | Xgenious' },
   description:
-    'Xgenious services: custom SaaS development, SaaS MVP development, custom web app development, mobile app development (iOS, Android, Flutter) and AI agent development. Get a quote for your project.',
+    'Custom SaaS development, SaaS MVP development, custom web app development, mobile app development and AI agent development. Get a quote for your project.',
 };
 
 type Card = {

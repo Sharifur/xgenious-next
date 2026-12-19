@@ -84,6 +84,7 @@ export const footerLinks = {
     { label: 'Terms Of Service', href: '/terms' },
   ],
   services: [
+    { label: 'All Services', href: '/services' },
     { label: 'Web App Development', href: '/web-app-development-company' },
     { label: 'Mobile App Development', href: '/mobile-app-development' },
     { label: 'SaaS Development', href: '/custom-saas-development-company' },

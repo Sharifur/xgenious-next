@@ -15,7 +15,7 @@ import FAQ, { type FaqItem } from '@/components/sections/FAQ';
 const faqItems: FaqItem[] = [
   {
     question: 'How fast can you actually ship a mobile app MVP?',
-    answer: 'A single-platform MVP (iOS or Android) takes 4–6 weeks on a fixed scope. A cross-platform Flutter build targeting both stores takes 6–10 weeks. A full-featured multi-role app with payments, admin panel, and compliance takes 12–16 weeks. We commit to a launch date in the proposal — not a rolling estimate.',
+    answer: 'A single-platform MVP (iOS or Android) takes 2–4 weeks on a fixed scope. A cross-platform Flutter build targeting both stores takes 6–10 weeks. A full-featured multi-role app with payments, admin panel, and compliance takes 12–16 weeks. We commit to a launch date in the proposal — not a rolling estimate.',
   },
   {
     question: 'Flutter, React Native, or native — which should I choose?',
@@ -23,7 +23,7 @@ const faqItems: FaqItem[] = [
   },
   {
     question: "What does the fixed price cover — and what's excluded?",
-    answer: 'The fixed price covers everything in the signed scope doc: UI/UX design, development, testing, App Store and Play Store submission, and 14–60 days of post-launch support depending on your tier. Excluded: Apple Developer and Google Play annual account fees, third-party API subscription costs, and scope changes after sign-off. Any additions are quoted separately before work begins.',
+    answer: 'The fixed price covers everything in the signed scope doc: UI/UX design, development, testing, App Store and Play Store submission, and 30-day, 6-month, or 1-year post-launch support depending on your tier. Excluded: Apple Developer and Google Play annual account fees, third-party API subscription costs, and scope changes after sign-off. Any additions are quoted separately before work begins.',
   },
   {
     question: 'Do you handle App Store and Play Store submission?',
@@ -39,7 +39,7 @@ const faqItems: FaqItem[] = [
   },
   {
     question: 'What happens after launch — do you offer support retainers?',
-    answer: 'Every engagement includes a post-launch warranty (14–60 days depending on tier). After that, we offer monthly retainer blocks covering OS compatibility updates, bug fixes, new feature sprints, and App Store update submissions. Most clients stay on a light retainer for 3–6 months, then transition to an in-house team or reduce to on-demand support.',
+    answer: 'Every engagement includes a post-launch warranty (30-day, 6-month, or 1-year depending on tier). After that, we offer monthly retainer blocks covering OS compatibility updates, bug fixes, new feature sprints, and App Store update submissions. Most clients stay on a light retainer for 3–6 months, then transition to an in-house team or reduce to on-demand support.',
   },
 ];
 import CTASection from './_components/CTASection';
