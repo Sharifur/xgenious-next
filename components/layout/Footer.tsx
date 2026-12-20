@@ -36,6 +36,7 @@ const SOCIAL_LINKS = [
 ];
 
 const SERVICES = [
+  { label: 'All Services', href: '/services' },
   { label: 'Web App Development', href: '/web-app-development-company' },
   { label: 'Mobile App Development', href: '/mobile-app-development' },
   { label: 'SaaS Development', href: '/custom-saas-development-company' },
@@ -218,7 +219,11 @@ export default function Footer() {
 
           {/* Services */}
           <div>
-            <h3 className="text-[15px] font-semibold text-white mb-5">Services</h3>
+            <h3 className="text-[15px] font-semibold text-white mb-5">
+              <Link href="/services" className="hover:text-[#F26B4E] transition-colors">
+                Services
+              </Link>
+            </h3>
             <ul className="space-y-3">
               {SERVICES.map((l) => (
                 <li key={l.label}>
