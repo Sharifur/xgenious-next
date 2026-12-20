@@ -15,7 +15,7 @@ export default function JsonLd() {
       availability: 'https://schema.org/InStock',
     },
     description:
-      'Fundorex is a self-hosted Laravel crowdfunding platform script with community campaigns, donor wallet, volunteer management, event ticketing, gift-based donations, 20+ payment gateways, and a Flutter mobile app. One-time purchase — no monthly fees.',
+      'Fundorex is a self-hosted Laravel crowdfunding platform script with community campaigns, donor wallet, volunteer management, event ticketing, gift-based donations, 20+ payment gateways, an optional Stripe Connect plugin for direct creator payouts, and a Flutter mobile app. One-time purchase — no monthly fees.',
     url: CANONICAL,
     author: { '@type': 'Organization', name: 'Xgenious', url: 'https://xgenious.com' },
     aggregateRating: {
@@ -202,6 +202,14 @@ export default function JsonLd() {
         acceptedAnswer: {
           '@type': 'Answer',
           text: 'Yes. Fundorex ships with an official plugin architecture — Super Admin controlled, safe to enable or disable, and it never touches core files. Use the manifest-based scaffolding system to build, test, and ship your own plugins. Full developer documentation, including the scaffold and manifest guide, is available at docs.xgenious.com/docs/fundorex/.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Does Fundorex support Stripe Connect for direct creator payouts?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: "Yes. The premium Stripe Connect plugin lets campaign creators connect a Stripe Express account from their dashboard. When someone pays with Stripe, the admin commission is kept on the platform and the remaining amount is transferred directly to the creator's connected account. It works with core campaign donations, Fundraising plugin pledges, community campaign contributions and recurring Stripe donations.",
         },
       },
       {

@@ -13,6 +13,7 @@ import MultiLanguage from './_components/MultiLanguage';
 import MobileApp from './_components/MobileApp';
 import TechStack from './_components/TechStack';
 import PluginDevelopment from './_components/PluginDevelopment';
+import PremiumPlugins from './_components/PremiumPlugins';
 import WhatsNew from './_components/WhatsNew';
 import Reviews from './_components/Reviews';
 import Pricing from './_components/Pricing';
@@ -72,6 +73,7 @@ export default function FundorexPage() {
       <MobileApp />
       <TechStack />
       <PluginDevelopment />
+      <PremiumPlugins />
       <WhatsNew />
       <Comparison />
       <Reviews />
