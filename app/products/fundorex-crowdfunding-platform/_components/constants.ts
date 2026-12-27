@@ -143,7 +143,9 @@ export const FEATURES: { title: string; desc: string; img?: string }[] = [
 ];
 
 export const CHANGELOG: { version: string; date: string; summary: string }[] = [
-  { version: 'Latest', date: 'September 15, 2026', summary: 'The plugin framework goes production-ready (discovery, enable/disable/uninstall, menus, assets, migrations, audit log). The new Fundraising plugin (Kickstarter-style crowdfunding) and AI Multilingual plugin (AI-assisted translation) both become feature-complete.' },
+  { version: 'Latest', date: 'December 20, 2026', summary: 'New premium Stripe Connect plugin — campaign owners connect a Stripe Express account and Stripe donations, pledges and community contributions are split automatically: the admin commission stays on the platform and the rest transfers directly to the creator.' },
+  { version: '3.2.0', date: 'October 6, 2026', summary: 'Tawk.to widget toggle, page-builder contact form widget, soft-delete and audit trail for campaigns, volunteer applications, event password protection, and native recurring donations via Stripe and Razorpay.' },
+  { version: '3.0.0', date: 'September 15, 2026', summary: 'The plugin framework goes production-ready (discovery, enable/disable/uninstall, menus, assets, migrations, audit log). The new Fundraising plugin (Kickstarter-style crowdfunding) and AI Multilingual plugin (AI-assisted translation) both become feature-complete.' },
   { version: '2.1.0', date: 'June 24, 2026', summary: 'Admin campaign preview for draft/archived/banned campaigns, emergency causes page-builder widget, PDF invoice redesign, and the Xendit payment gateway.' },
   { version: '2.0.2', date: 'June 4, 2026', summary: 'reCAPTCHA v2/v3 selector, donor name/email fields on donation logs, and compact K/M/B amount formatting.' },
   { version: '2.0.0', date: 'May 19, 2026', summary: 'Major overhaul — brand-new admin panel and frontend rebuilt with Tailwind CSS, plus a visual drag-and-drop page builder.' },

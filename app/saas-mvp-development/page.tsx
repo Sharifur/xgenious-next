@@ -107,9 +107,9 @@ const breadcrumbSchema = {
 };
 
 export const metadata: Metadata = {
-  title: 'SaaS MVP Development — Ship in 6–10 Weeks',
+  title: 'SaaS MVP Development Company — Ship in 6–10 Weeks',
   description:
-    'Custom SaaS and software MVPs from scratch, shipped in 4–16 weeks. Clean codebase that scales — not throwaway prototype code.',
+    'SaaS MVP development: custom SaaS and software MVPs from scratch, shipped in 4–16 weeks. Clean codebase that scales — not throwaway prototype code.',
   metadataBase: new URL(BASE_URL),
   alternates: {
     canonical: '/saas-mvp-development',

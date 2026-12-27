@@ -22,7 +22,7 @@ async function verifyRecaptcha(token: string): Promise<boolean> {
 }
 
 export async function POST(req: NextRequest) {
-  const { firstName, lastName, email, subject, message, recaptchaToken } = await req.json();
+  const { firstName, lastName, email, whatsapp, subject, message, recaptchaToken } = await req.json();
 
   if (process.env.RECAPTCHA_SECRET_KEY) {
     if (!recaptchaToken) {
@@ -45,6 +45,8 @@ export async function POST(req: NextRequest) {
 
   const toEmail = process.env.CONTACT_TO_EMAIL!;
   const fromEmail = `Xgenious <${process.env.CONTACT_FROM_EMAIL!}>`;
+  const whatsappNumber = typeof whatsapp === 'string' ? whatsapp.trim() : '';
+  const safeWhatsapp = whatsappNumber.replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
   try {
     await ses.send(
@@ -59,7 +61,7 @@ export async function POST(req: NextRequest) {
           },
           Body: {
             Text: {
-              Data: `Name: ${firstName} ${lastName}\nEmail: ${email}\n\n${message}`,
+              Data: `Name: ${firstName} ${lastName}\nEmail: ${email}${whatsappNumber ? `\nWhatsApp: ${whatsappNumber}` : ''}\n\n${message}`,
               Charset: 'UTF-8',
             },
             Html: {
@@ -88,6 +90,12 @@ export async function POST(req: NextRequest) {
                   <a href="mailto:${email}" style="font-size:14px;color:#ec7161;text-decoration:none;">${email}</a>
                 </td>
               </tr>
+              ${whatsappNumber ? `<tr>
+                <td style="padding:0 0 14px;border-top:1px solid #f0f0f0;padding-top:14px;">
+                  <p style="margin:0 0 2px;font-size:11px;font-weight:600;color:#9ca3af;text-transform:uppercase;letter-spacing:0.06em;">WhatsApp</p>
+                  <a href="https://wa.me/${safeWhatsapp.replace(/[^\d+]/g, '')}" target="_blank" rel="noopener noreferrer" style="font-size:15px;color:#0F1112;text-decoration:none;">${safeWhatsapp}</a>
+                </td>
+              </tr>` : ''}
               <tr>
                 <td style="padding:0 0 14px;border-top:1px solid #f0f0f0;padding-top:14px;">
                   <p style="margin:0 0 2px;font-size:11px;font-weight:600;color:#9ca3af;text-transform:uppercase;letter-spacing:0.06em;">Subject</p>

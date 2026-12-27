@@ -82,6 +82,10 @@ const FAQS = [
     a: "Yes. Fundorex ships with an official plugin architecture — Super Admin controlled, safe to enable or disable, and it never touches core files. Use the manifest-based scaffolding system to build, test, and ship your own plugins. Full developer documentation, including the scaffold and manifest guide, is available at docs.xgenious.com/docs/fundorex/.",
   },
   {
+    q: 'Does Fundorex support Stripe Connect for direct creator payouts?',
+    a: 'Yes. The premium Stripe Connect plugin lets campaign creators connect a Stripe Express account from their dashboard. When someone pays with Stripe, the admin commission is kept on the platform and the remaining amount is transferred directly to the creator\'s connected account. It works with core campaign donations, Fundraising plugin pledges, community campaign contributions and recurring Stripe donations.',
+  },
+  {
     q: "What's Fundorex's refund policy?",
     a: "Refunds depend on where you purchased. Bought via CodeCanyon? Envato's own refund policy applies (codecanyon.net/page/customer_refund_policy), not Xgenious's. Bought directly through xgenious.com — Bundle Pack or Extended License checkout? You get a 14-day refund window; just contact support with your receipt. Add-on services like installation are non-refundable once work begins.",
   },
