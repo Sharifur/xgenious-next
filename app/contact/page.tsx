@@ -73,6 +73,7 @@ export default function ContactPage() {
     firstName: '',
     lastName: '',
     email: '',
+    whatsapp: '',
     subject: '',
     message: '',
   });
@@ -147,7 +148,7 @@ export default function ContactPage() {
                   <button
                     onClick={() => {
                       setSubmitted(false);
-                      setForm({ firstName: '', lastName: '', email: '', subject: '', message: '' });
+                      setForm({ firstName: '', lastName: '', email: '', whatsapp: '', subject: '', message: '' });
                       setError('');
                     }}
                     className="text-[13px] text-[#ec7161] font-medium underline underline-offset-2"
@@ -191,6 +192,20 @@ export default function ContactPage() {
                       onChange={handleChange}
                       required
                       placeholder="john@example.com"
+                      className="rounded-xl border border-[#E5E7EC] px-4 py-3 text-[14px] text-[#0F1112] placeholder:text-[#9ca3af] outline-none focus:border-[#ec7161] transition-colors"
+                    />
+                  </div>
+
+                  <div className="flex flex-col gap-1.5">
+                    <label className="text-[13px] font-medium text-[#0F1112]">
+                      WhatsApp Number <span className="text-[#6b7280] font-normal">(optional)</span>
+                    </label>
+                    <input
+                      name="whatsapp"
+                      type="tel"
+                      value={form.whatsapp}
+                      onChange={handleChange}
+                      placeholder="+880 1XXX XXXXXX"
                       className="rounded-xl border border-[#E5E7EC] px-4 py-3 text-[14px] text-[#0F1112] placeholder:text-[#9ca3af] outline-none focus:border-[#ec7161] transition-colors"
                     />
                   </div>
