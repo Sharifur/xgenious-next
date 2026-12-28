@@ -58,6 +58,32 @@ One installation hosts unlimited businesses with strict company_id isolation, a 
 - Stack: Laravel 13, PHP 8.4+, MySQL 8 / SQLite, React 19, Inertia.js, TypeScript, Vite, Spatie Permission, DomPDF, Stripe
 - Target users: Small businesses, accountants, bookkeepers, agencies, developers and self-hosters evaluating a free QuickBooks/Xero/Wave/Akaunting alternative
 
+
+### Genius Support
+Free self-hosted support portal and ticketing system. Laravel + Laravel Reverb (PHP 8.2+). 7 modules: customer ticket portal with guest submission, agent dashboard, admin panel, knowledge base, SLA management, email-to-ticket via IMAP, real-time WebSocket updates.
+- [Genius Support landing page](https://xgenious.com/free-software/genius-support)
+- [Live demo](https://genius-support.xgenious.com)
+- [Documentation](https://genius-support.xgenious.com/docs/index.html)
+- License: MIT
+- Stack: Laravel, PHP 8.2+, Laravel Reverb
+- Target users: support teams, SaaS startups, agencies replacing Zendesk/Freshdesk
+
+### Genius Campaign
+Free self-hosted email marketing and outreach platform. NestJS API/workers, PostgreSQL, Redis send queue. 9 modules: contacts with custom fields, templates, multi-step drip sequences, campaigns, deliverability tools, sender rotation across AWS SES / Gmail Workspace, inbound/outbound webhooks, AI-assisted template editor, bulk email verification.
+- [Genius Campaign landing page](https://xgenious.com/free-software/genius-campaign)
+- [Documentation](https://xgeniousllc.github.io/geniousCampaign/#/)
+- License: MIT
+- Stack: NestJS, PostgreSQL, Redis
+- Target users: marketing teams, agencies, founders running cold outreach
+
+### Genius Debug
+Free self-hosted Sentry alternative for JavaScript and Next.js/React apps. Captures runtime errors, groups issues, symbolicates source-mapped stack traces, distributed traces and short session replays; reuses the standard Sentry SDK.
+- [Genius Debug landing page](https://xgenious.com/free-software/genius-debug)
+- [Documentation](https://xgeniousllc.github.io/geniusDebug/index.html)
+- License: MIT (intended; LICENSE file being finalized)
+- Stack: NestJS + TypeScript, PostgreSQL, Redis
+- Target users: Next.js/React teams, agencies, self-hosters replacing Sentry SaaS
+
 ## Premium Scripts & Marketplace Products
 
 ### Xilancer — Freelancer Marketplace Script
@@ -67,7 +93,7 @@ Complete self-hosted freelancer marketplace script. Build a Fiverr or Upwork clo
 - [Purchase on CodeCanyon](https://codecanyon.net/item/xilancer-all-in-one-freelancer-marketplace-platform/)
 - Stack: Laravel (PHP 8.1+), Vue.js, MySQL, Flutter (mobile apps), Stripe & PayPal escrow
 - Rating: 4.36/5 on CodeCanyon · 45 reviews · 10,000+ installs
-- Pricing: Regular $59 · Bundle $149 · Complete Package $282 (all one-time)
+- Pricing: Regular License $59 · Everything Bundle $99 (was $282) · Exclusive License $299 (was $500) — all one-time
 - Includes: Gig marketplace, project bidding, escrow payments, real-time chat, native Android/iOS apps, admin panel, multi-language + RTL support
 - Keywords: freelancing platform script, fiverr clone script, upwork clone laravel, laravel freelancer marketplace
 
@@ -78,7 +104,7 @@ Complete self-hosted on-demand service marketplace. Build a TaskRabbit, UrbanCla
 - [Purchase on CodeCanyon](https://codecanyon.net/item/prohandy-on-demand-home-service-marketplace-platform/55091770)
 - Stack: Laravel 12, Flutter 3.32, MySQL, Google Maps, Firebase push notifications
 - Rating: 5.0/5 on CodeCanyon · 6 reviews · 73+ sales
-- Pricing: Regular $39 (one-time) · Extended $149 (one-time, SaaS rights)
+- Pricing: Regular License $39 · Everything Bundle $69 · Exclusive License $149 (SaaS rights) — one-time
 - Includes: Client Flutter app, Provider Flutter app, Laravel admin panel, real-time live chat, cart-based booking, job posting + hiring flow, identity verification, coupon system, provider wallet + withdrawals, 19 payment gateways (PayPal, Stripe, Razorpay, Paystack, Flutterwave, Mollie, Midtrans, Cashfree, Instamojo, Mercado Pago, Zitopay, Square, CinetPay, PayTabs, Billplz, Toyyibpay, PayFast, Paytm, Manual), social login (Google, Facebook, Apple), multilingual, dark/light theme
 - Keywords: on demand home service marketplace script, laravel flutter marketplace, taskrabbit clone script, urbanclap clone, handy clone script, service booking platform
 
@@ -89,7 +115,7 @@ Complete self-hosted multi-vendor on-demand service marketplace script and app. 
 - [Purchase on CodeCanyon](https://codecanyon.net/item/qixer-multivendor-on-demand-service-marketplace-and-service-finder/36475708)
 - Stack: Laravel 12, PHP 8.3+, Flutter 3.x, MySQL 8+, Firebase push notifications, GPS service discovery
 - Rating: 4.5/5 on CodeCanyon · 46 reviews · 712 sales
-- Pricing: Regular $59 (web platform, one-time) · Everything Bundle $99 (web + wallet + job posting + seller subscription + live chat + buyer & seller Flutter apps — total value $263, save $164) · Exclusive License $199 (SaaS rights, white-label, unlimited marketplaces)
+- Pricing: Regular License $59 (web platform) · Everything Bundle $99 (web + wallet + job posting + seller subscription + live chat + buyer & seller Flutter apps — total value $263, save $164) · Exclusive License $199 (SaaS rights, white-label, unlimited marketplaces) — one-time
 - Revenue models: Commission on completed orders + recurring subscription fees for providers (run both simultaneously)
 - Mobile apps: Buyer Flutter app (iOS & Android) + Seller/Provider Flutter app (iOS & Android) — Play Store links on product page
 - Includes: GPS service search & discovery, drag-and-drop page/menu/form builders (30+ widgets), 20+ payment gateways (PayPal, Stripe, Razorpay, Paytm, Flutterwave, and more), live buyer–seller chat, provider availability & booking slots, service area radius control, coupon system, buyer wallet, review & rating system, payout & withdrawal system, job posting module, email templates & automation, role-based admin permissions, multi-language + RTL support, real-time push notifications, free cPanel installation
@@ -101,7 +127,7 @@ RAG-powered AI chatbot SaaS script. Trains on your store's knowledge base (PDFs,
 - [Live demo](https://botmerze.bytesed.com)
 - [Purchase on CodeCanyon](https://codecanyon.net/item/botmerze-ai-chatbot-saas-for-ecommerce-with-woocommerce-shopify-api-integration/63267734)
 - Stack: Laravel 12, PHP 8.3+, PostgreSQL 16+ + pgvector (RAG), OpenAI GPT (your API key), Redis, Tesseract OCR
-- Pricing: Regular $49 (one-time) / Everything Bundle $69 (one-time, SaaS rights) / Exclusive $199 (one-time, white-label + source code) — no monthly fees
+- Pricing: Regular License $49 / Everything Bundle $69 (SaaS rights) / Exclusive License $199 (white-label + source code) — one-time, no monthly fees
 - Key features: RAG with pgvector embeddings, WooCommerce & Shopify real-time sync, multi-client SaaS management, drag-and-drop widget builder, lead capture, 18+ payment gateways for SaaS billing, built-in support ticket system with human handoff, product recommendations & cross-sell, OCR image training, YouTube transcript ingestion
 - Comparison: vs Tidio ($29–$499/mo), vs Intercom ($74+/mo), vs Gorgias ($50+/mo) — Botmerze is one-time, self-hosted, no per-seat pricing
 - Keywords: AI chatbot SaaS, WooCommerce chatbot, Shopify chatbot, self-hosted chatbot script, RAG chatbot, Laravel chatbot, ecommerce AI chatbot, chatbot SaaS script
@@ -129,7 +155,8 @@ Self-hosted multi-vendor eCommerce marketplace built on Laravel 10. Run a single
 - [Purchase on CodeCanyon](https://codecanyon.net/item/safecart-multivendor-laravel-ecommerce-platform/49428309)
 - Stack: Laravel 10, PHP 8.1+, MySQL 8.x, Bootstrap 4, Flutter (3 mobile apps)
 - Rating: 3.36/5 on CodeCanyon · 22 reviews · 402+ sales
-- Pricing: Regular $39 (CodeCanyon, base script) / Vendor Bundle $99 (all 4 premium plugins + 3 Flutter apps, normally $149) / Exclusive Pack $199 (source code rights + branding removal + professional installation, normally $399) — one-time, no monthly fees
+- Pricing: Regular License $39 (CodeCanyon, base script) / Vendor Bundle $99 (all 4 premium plugins + 3 Flutter apps, normally $149) / Exclusive Pack $199 (source code rights + branding removal + professional installation, normally $399) — one-time, no monthly fees
+- Included premium plugins (Vendor Bundle & Exclusive Pack only — NOT Regular): Live Chat Plugin, Delivery Man Plugin, Refund Plugin, POS Plugin
 - Mobile apps: Customer Flutter app, Vendor Flutter app, Delivery Man Flutter app (all Android & iOS, included from the Vendor Bundle) — Google Play IDs: com.xgenious.safecart, com.xgenious.safecart_vendor_app, com.xgenious.safecart_delivery_app
 - Premium plugins: Live Chat ($19), Delivery Man ($19), Refund ($19), POS ($39) — $96 value, all included in Vendor Bundle & Exclusive Pack
 - Key features: separate admin/vendor/customer dashboards, per-vendor commission (flat or percentage), POS with barcode scanner + walk-in orders + dedicated POS gateway, live delivery tracking, 26+ payment gateways (Stripe, PayPal, Razorpay, Flutterwave, Paystack, Mollie, and more), digital wallet for all roles, campaign countdown timers, advanced product variants & inventory, structured refund workflow, support ticket system, wishlist & quick view, 4 no-code drag & drop builders
@@ -173,7 +200,8 @@ Self-hosted multi-tenancy eCommerce SaaS on Laravel — launch a Shopify-style p
 - [Live demo](https://nazmart.net/)
 - [Purchase on CodeCanyon](https://codecanyon.net/item/nazmart-multitenancy-ecommerce-platform-saas/42802410)
 - Stack: Laravel, PHP, MySQL, Flutter (mobile apps), multi-tenant architecture
-- Pricing: Regular $69 / Bundle $99 / Complete $299 — one-time, no monthly fees
+- Pricing: Regular License $69 (core web panel only — does NOT let you charge tenants) / Everything Bundle $99 (17 premium plugins + Flutter app + POS + domain reseller; lets you charge tenants) / Exclusive License $299 (source code modification rights, branding removal, installation; lets you charge tenants) — one-time, no monthly fees
+- Included premium plugins (Everything Bundle & Exclusive License only — NOT Regular): AI Integration, Abandoned Cart Recovery, Cart Discount, FOMO Notification, GDPR Data Export, Multi Currency, Point of Sales, Product Badge, Site Analytics, Shipping Plugin, Affiliate Program, Google Merchant Feed Sync, Loyalty Points, SMS Gateway, WooCommerce Import, Single Page Checkout, Cloud Storage
 - Key features: multi-tenant store provisioning, vendor subscription billing, custom domain mapping per store, themes, 20+ payment gateways, Flutter customer mobile apps, admin SaaS management
 - Keywords: multi tenancy ecommerce platform, ecommerce saas script, shopify clone script, laravel multi tenant ecommerce, white label ecommerce platform, saas ecommerce builder
 
@@ -184,7 +212,7 @@ Self-hosted multi-tenant website-builder SaaS on Laravel — launch your own Wix
 - [Admin demo](https://multisaas.bytesed.com/admin)
 - [Purchase on CodeCanyon](https://codecanyon.net/item/multisass-multitenancy-multipurpose-website-builder-sass/41892997)
 - Stack: Laravel, PHP, MySQL, multi-tenant architecture
-- Pricing: Regular $59 (normally $89) / Bundle $99 (normally $199) / Exclusive $299 (normally $499) — one-time
+- Pricing: Regular License $59 (normally $89) / Bundle Pack $99 (normally $199) / Exclusive Bundle Pack $299 (normally $499) — one-time
 - Key features: 10+ modules, 15+ themes, drag & drop builder, custom domain per tenant, subscription billing, 19+ payment gateways, white-label
 - Keywords: website builder saas, multi-tenant website builder, white label website builder, saas website builder script, build your own website builder, wix clone script
 
@@ -206,7 +234,8 @@ Self-hosted classified ads / listing platform on Laravel — launch an OLX or Cr
 - [Admin demo](https://listocean.bytesed.com/admin)
 - [Purchase on CodeCanyon](https://codecanyon.net/item/listocean-classified-ads-listing-platform/53068796)
 - Stack: Laravel, PHP, MySQL
-- Pricing: Regular $29 (CodeCanyon) / Full Pack $59 (normally $99) / Exclusive $149 (normally $249) — one-time, no monthly fees
+- Pricing: Regular License $29 (CodeCanyon) / Everything Bundle $59 (normally $99) / Exclusive Pack $149 (normally $249) — one-time, no monthly fees
+- Included premium plugins (Everything Bundle & Exclusive Pack only — NOT Regular): Live Chat Plugin, Membership Plugin, Wallet Plugin, SMS Gateway Plugin
 - Key features: post/browse classified listings, real-time live chat, Google Maps location, membership & promotion plans, wallet, reviews, 4 drag & drop no-code builders, multiple payment gateways
 - Keywords: classified ads script, classified ads laravel, olx clone script, craigslist clone script, local marketplace script, php classified script, classified listing platform
 
@@ -218,7 +247,7 @@ Self-hosted crowdfunding / fundraising platform on Laravel — launch a Kickstar
 - [Changelog](https://docs.xgenious.com/docs/fundorex/instructions/changes-logs/)
 - [Plugin development docs](https://docs.xgenious.com/docs/fundorex/plugin-development/scaffold-manifest/)
 - Stack: Laravel 12, PHP 8.2+, MySQL, Flutter (mobile app)
-- Pricing: Regular $69 / Combo $79 / Extended $199 — one-time, no monthly fees
+- Pricing: Regular License $69 / Everything Bundle $79 (was $196) / Extended License $199 (was $299) — one-time, no monthly fees
 - Key features: donation & community campaigns, Fundraising plugin (Kickstarter-style reward crowdfunding), donor wallet, volunteer management, event ticketing, 20+ payment gateways, Flutter mobile app, extensible plugin architecture, admin dashboard
 - Keywords: crowdfunding platform script, laravel crowdfunding script, kickstarter clone script, gofundme clone script, fundraising platform script, donation website script, crowdfunding script codecanyon
 
@@ -228,7 +257,7 @@ Self-hosted on-demand car service marketplace on Laravel + Flutter — connect c
 - [Live demo](https://car-service.bytesed.com/)
 - [Purchase on CodeCanyon](https://codecanyon.net/item/gocar-mechanic-and-car-service-provider/57643970)
 - Stack: Laravel, Flutter, MySQL
-- Pricing: Regular $39 / Combo $69 / Extended $149 — one-time, no monthly fees
+- Pricing: Regular License $39 / Everything Bundle $69 (was $88) / Exclusive License $149 — one-time, no monthly fees
 - Key features: car owner & mechanic apps, vehicle-specific service booking, real-time tracking, provider wallet & payouts, 19+ payment gateways, admin dashboard
 - Keywords: on demand car service marketplace script, mechanic booking marketplace script, uber for car services script, car repair booking platform, car service booking app script
 
@@ -238,7 +267,8 @@ Self-hosted AI chatbot + support ticketing SaaS on Laravel — build a Crisp or 
 - [Live demo](https://helpnest.xgenious.com/)
 - [Purchase on CodeCanyon](https://codecanyon.net/item/helpnest-ai-powered-chatbot-and-support-ticketing-system-saas/60825518)
 - Stack: Laravel, PHP, MySQL, semantic AI
-- Pricing: Regular $59 / Combo $89 / Extended $199 — one-time, no monthly fees
+- Pricing: Regular License $59 / Everything Bundle $89 (was $108) / Exclusive License $199 (was $299) — one-time, no monthly fees
+- Included premium plugins (Everything Bundle & Exclusive License only — NOT Regular): WhatsApp AI Chatbot, Messenger & Instagram DM Chatbot, TikTok DM Replies, Integrations Hub (Slack, Discord & Telegram), Store Import (Shopify & WooCommerce), CRM Sync (HubSpot, Zapier, Make & n8n), Ad Tracking (Server-Side Meta & Google Ads), SEO Suite, Knowledge Sources (Zendesk & GitHub Docs), Analytics Pro (CSAT, Missed Questions & AI Spend), Chat Translation for Multilingual Support, Privacy & Compliance (PII Masking & Auto-Delete), EU Compliance (DPA, AI Disclosure & VAT Invoices)
 - Key features: semantic AI chatbot, support ticketing with human handoff, multi-tenant SaaS management, subscription billing, white-label, knowledge base
 - Keywords: ai chatbot script, laravel chatbot script, customer support chatbot script, intercom alternative self-hosted, crisp alternative script, helpdesk script laravel, white label chatbot software
 
