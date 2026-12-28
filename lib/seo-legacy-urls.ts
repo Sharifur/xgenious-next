@@ -39,6 +39,10 @@ const sameContent: Redirect[] = [
   { source: '/multipurpose-cms-landing-page-website-2022', destination: '/cms-landing-page', permanent: true },
   { source: '/how-to-set-up-google-recaptcha', destination: '/how-to-add-google-recaptcha-for-your-website', permanent: true },
   { source: '/privacy-policy-2', destination: '/privacy-policy', permanent: true },
+  { source: '/role-of-mobile-apps-for-ecommerce-businesses', destination: '/mobile-apps-for-e-commerce-the-key-to-your-success', permanent: true },
+  { source: '/best-content-management-system-2022', destination: '/best-content-management-system', permanent: true },
+  { source: '/xilancer-freelancer-platform', destination: '/products/xilancer-freelancer-marketplace-script', permanent: true },
+  { source: '/our-products/tag/online-grocery', destination: '/products/grenmart-organic-grocery-ecommerce', permanent: true },
   { source: '/products/helpnest', destination: '/products/helpnest-ai-chatbot-support-script', permanent: true },
   { source: '/our-products/dizzcox-multipurpose-website-business-management-system-cms', destination: '/products/nexelit-multipurpose-website-business-management-system-cms', permanent: true },
   { source: '/our-products/multipurpose-website-and-business-cms', destination: '/products/nexelit-multipurpose-website-business-management-system-cms', permanent: true },
@@ -72,6 +76,8 @@ const closestPage: Redirect[] = [
   { source: '/our-products/category/laravel', destination: '/', permanent: true },
   { source: '/mothers-days-offers', destination: '/', permanent: true },
   { source: '/mid-year-sale', destination: '/', permanent: true },
+  { source: '/up-to-50-off-envato-mid-year-sale', destination: '/', permanent: true },
+  { source: '/installation', destination: '/', permanent: true },
   { source: '/bfcm', destination: '/', permanent: true },
   { source: '/technical-support-', destination: '/support-policy', permanent: true },
 ];
@@ -96,9 +102,15 @@ export const goneSources: string[] = [
   '/megamenu/documentation-megamenu',
   '/megamenu/product-archive-featured-product',
   '/megamenu/support-ticketing',
+  // Retired Buxkit product page. Docs under /docs/buxkit/ already return 410.
+  // Slash form still 308-strips first, matching the other goneSources.
+  '/our-products/buxkit-software-landing-platform',
   // Junk path from the report: a bare ampersand. Do not add /wp-content here:
   // the blog's theme CSS and images are served from /wp-content via vercel.json.
   '/&',
+  // Junk path from the report: a bare dollar sign, raw and percent-encoded.
+  '/$',
+  '/%24',
   // Build files from older deploys listed in the report. Vercel answers 404 for a
   // missing /_next/static file before any afterFiles rewrite, so they are listed
   // one by one. Remove them once Search Console has validated the fix.
