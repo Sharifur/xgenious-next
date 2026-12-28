@@ -132,6 +132,75 @@ const nextConfig: NextConfig = {
       },
       // Legacy URLs from the Search Console Not found (404) report.
       ...legacyRedirects,
+      // Docs moved to docs.xgenious.com. These must beat the slash strip
+      // below: vercel.json used to own /docs, but that ran after the strip,
+      // so /docs/nexelit/ took 3 hops (strip, host change, docs adds slash).
+      // Destinations keep the trailing slash that docs treats as canonical.
+      // Slash forms are listed first so :path* cannot capture a trailing slash.
+      {
+        source: '/docs',
+        destination: 'https://docs.xgenious.com/',
+        permanent: true,
+      },
+      {
+        source: '/docs/',
+        destination: 'https://docs.xgenious.com/',
+        permanent: true,
+      },
+      {
+        source: '/docs/:path*/',
+        destination: 'https://docs.xgenious.com/docs/:path*/',
+        permanent: true,
+      },
+      {
+        source: '/docs/:path*',
+        destination: 'https://docs.xgenious.com/docs/:path*/',
+        permanent: true,
+      },
+      // WordPress feeds 301 to the homepage. Slash forms used to strip first
+      // (2 hops). Redirect both forms here so crawlers land on / in one hop.
+      {
+        source: '/feed/',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/feed',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/feed/:path*/',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/feed/:path*',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/:slug/feed/',
+        destination: '/',
+        permanent: true,
+      },
+      {
+        source: '/:slug/feed',
+        destination: '/',
+        permanent: true,
+      },
+      // Date archives such as /2022/07/ and /2024/09/. Slash strip used to
+      // run first; WordPress then 301d some months to / and 404d others.
+      {
+        source: '/:year(\\d{4})/:month(\\d{2})/',
+        destination: '/blog',
+        permanent: true,
+      },
+      {
+        source: '/:year(\\d{4})/:month(\\d{2})',
+        destination: '/blog',
+        permanent: true,
+      },
       {
         // Replaces the automatic trailing-slash redirect disabled above.
         // Source requires the slash, so slashless URLs do not match and
