@@ -15,7 +15,7 @@ import BottomCta from './_components/BottomCta';
 const CANONICAL = 'https://xgenious.com/handyman-app-script';
 
 export const metadata: Metadata = {
-  title: { absolute: 'Handyman App Script with Flutter Apps & Admin | ProHandy' },
+  title: { absolute: 'Handyman Script: Handyman App Script with Flutter Apps | ProHandy' },
   description: 'ProHandy handyman app script: Laravel admin, Flutter customer and provider apps, cart booking, job posts with offers, 19 gateways. $69 with apps.',
   alternates: { canonical: CANONICAL },
   openGraph: {
