@@ -1,21 +1,22 @@
 import Link from 'next/link';
 import { COLOR } from '@/app/products/prohandy-on-demand-home-service-marketplace/_components/constants';
+import { BUSINESS_STANDARD_URL, INC42_URL, URBAN_COMPANY_VERIFY_URL } from './copy';
 
 const FACTS = [
   {
-    text: 'Customers may pay a convenience fee, and professionals pay commissions and platform fees. Urban Company\'s commissions and fees were 28.3% of professionals\' average gross earnings in the nine months to December 2025.',
+    text: 'Customers may pay a convenience fee, and professionals pay commissions and platform fees. Urban Company\'s commissions and fees were 28.3% of service professionals\' average gross earnings in the nine months to December 2025. That figure is not the company\'s overall take rate.',
     source: 'Inc42, 4 Sep 2026',
-    href: 'https://inc42.com/features/inside-urban-companys-marketplace-model-what-it-keeps-from-every-booking/',
+    href: INC42_URL,
   },
   {
-    text: 'In FY26 it processed ₹4,290 crore of transactions on ₹1,556 crore of revenue.',
+    text: 'In FY26, net transaction value was ₹4,290 crore and revenue from operations was ₹1,556 crore.',
     source: 'Business Standard, 8 May 2026',
-    href: 'https://www.business-standard.com/companies/quarterly-results/urban-company-s-loss-widens-to-161-crore-despite-strong-revenue-growth-126050801474_1.html',
+    href: BUSINESS_STANDARD_URL,
   },
   {
-    text: 'It verifies professionals\' ID documents and past work before they go live.',
+    text: 'It verifies professionals, including ID documents and past work.',
     source: 'Urban Company blog',
-    href: 'https://www.urbancompany.com/blog/building-indias-largest-marketplace-for-services-what-it-takes',
+    href: URBAN_COMPANY_VERIFY_URL,
   },
 ];
 
@@ -39,7 +40,7 @@ export default function Money() {
         </ul>
         <p className="mt-6">
           <Link href="/urban-company-business-model" className="text-[15px] font-semibold underline underline-offset-2" style={{ color: COLOR }}>
-            Read the full Urban Company business model →
+            Read the full Urban Company business model
           </Link>
         </p>
       </div>

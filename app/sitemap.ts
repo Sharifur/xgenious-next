@@ -33,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/terms-of-service`, lastModified: '2026-05-17', priority: 0.3, changeFrequency: 'yearly' as const },
     { url: `${BASE_URL}/shopify-clone-script`, lastModified: '2026-11-25', priority: 0.9, changeFrequency: 'monthly' as const },
     { url: `${BASE_URL}/handyman-app-script`, lastModified: '2026-11-25', priority: 0.9, changeFrequency: 'monthly' as const },
-    { url: `${BASE_URL}/urban-company-clone-script`, lastModified: '2026-11-25', priority: 0.8, changeFrequency: 'monthly' as const },
+    { url: `${BASE_URL}/urban-company-clone-script`, lastModified: '2027-01-01', priority: 0.8, changeFrequency: 'monthly' as const },
     { url: `${BASE_URL}/products/nazmart-multi-tenancy-ecommerce-platform`, lastModified: '2026-11-25', priority: 0.9, changeFrequency: 'weekly' as const },
     { url: `${BASE_URL}/products/xilancer-freelancer-marketplace-script`, lastModified: '2026-05-28', priority: 0.9, changeFrequency: 'monthly' as const },
     { url: `${BASE_URL}/products/fundorex-crowdfunding-platform`, lastModified: '2026-05-30', priority: 0.9, changeFrequency: 'monthly' as const },

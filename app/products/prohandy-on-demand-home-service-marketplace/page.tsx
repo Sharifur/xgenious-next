@@ -89,6 +89,7 @@ export default function ProhandyPage() {
           { href: '/top-on-demand-service-business-ideas', label: 'Top on-demand service business ideas', blurb: 'On-demand service business ideas worth building, and how a ready-made home service marketplace script gets you to launch faster.' },
           { href: '/best-on-demand-service-marketplace-platforms', label: 'Best on-demand service marketplace scripts', blurb: '10 handyman and home service scripts compared by real price, included apps and update date.' },
           { href: '/handyman-app-script', label: 'Handyman app script', blurb: 'Everything included in ProHandy, with licence and hosting answers.' },
+          { href: '/urban-company-clone-script', label: 'Urban Company clone script', blurb: 'Launch an Urban Company-style marketplace in your city with ProHandy.' },
         ]}
       />
       <BundleValueNudge
