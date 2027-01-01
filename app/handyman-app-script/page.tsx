@@ -60,6 +60,7 @@ export default function HandymanAppScriptPage() {
           { href: '/how-to-build-an-app-like-taskrabbit', label: 'How to build an app like TaskRabbit', blurb: 'What a custom handyman app costs, and how long an agency build takes.' },
           { href: '/urban-company-business-model', label: 'Urban Company business model', blurb: 'How Urban Company makes money, with FY26 numbers.' },
           { href: '/top-on-demand-home-services-business-models', label: 'Home services business models', blurb: 'Commission, booking fees and other ways a home service marketplace earns.' },
+          { href: '/urban-company-clone-script', label: 'Urban Company clone script', blurb: 'How the Urban Company model maps to ProHandy, including gaps and launch steps.' },
         ]}
       />
       <BottomCta />
